@@ -1,0 +1,3640 @@
+{
+  "directed": true,
+  "multigraph": true,
+  "graph": {},
+  "nodes": [
+    {
+      "type": "Scheme",
+      "id": "Assistance to the farmers for quality seed production"
+    },
+    {
+      "type": "Component",
+      "id": "Seed Multiplication Scheme of Paddy"
+    },
+    {
+      "type": "Subsidy_or_Incentive",
+      "id": "Rs.2/- per Kg of seed"
+    },
+    {
+      "type": "Eligibility_Rule",
+      "id": "All farmers who produce and supply the seeds to the Department of Agriculture on Contract basis"
+    },
+    {
+      "type": "Contact_Official",
+      "id": "Assistant Agricultural officer at the Village Level"
+    },
+    {
+      "type": "Scheme",
+      "id": "Paddy Premium"
+    },
+    {
+      "type": "Component",
+      "id": "Certified class seeds"
+    },
+    {
+      "type": "Eligibility_Rule",
+      "id": "farm women groups"
+    },
+    {
+      "type": "Eligibility_Rule",
+      "id": "Farmers Interest Groups"
+    },
+    {
+      "type": "Contact_Official",
+      "id": "Assistant Seed Officer"
+    },
+    {
+      "type": "Contact_Official",
+      "id": "Deputy Agricultural Officer"
+    },
+    {
+      "type": "Contact_Official",
+      "id": "Agricultural Officer at the Block Level"
+    },
+    {
+      "type": "Contact_Official",
+      "id": "Assistant Director of Agriculture at the Block Level"
+    },
+    {
+      "type": "Contact_Official",
+      "id": "Joint Director of Agriculture at the District Level"
+    },
+    {
+      "type": "Scheme",
+      "id": "Macro Management Mode Schemes"
+    },
+    {
+      "type": "Scheme",
+      "id": "Cereals Development Programme - Paddy"
+    },
+    {
+      "type": "Component",
+      "id": "Quality seed Distribution through seed village concept"
+    },
+    {
+      "type": "Component",
+      "id": "Demonstrations on System of Rice Intensification"
+    },
+    {
+      "type": "Subsidy_or_Incentive",
+      "id": "Rs.5 per kg"
+    },
+    {
+      "type": "Subsidy_or_Incentive",
+      "id": "Rs 3000 per demonstration of 0.4 Ha"
+    },
+    {
+      "type": "Eligibility_Rule",
+      "id": "All farmers"
+    },
+    {
+      "type": "Eligibility_Rule",
+      "id": "Small/Marginal women farmers"
+    },
+    {
+      "type": "Eligibility_Rule",
+      "id": "30% flow to SC/ST"
+    },
+    {
+      "type": "District_or_Region",
+      "id": "Chennai"
+    },
+    {
+      "type": "District_or_Region",
+      "id": "The Nilgiris"
+    },
+    {
+      "type": "District_or_Region",
+      "id": "Nagapattinam"
+    },
+    {
+      "type": "District_or_Region",
+      "id": "Tiruvarur"
+    },
+    {
+      "type": "District_or_Region",
+      "id": "Sivagangai"
+    },
+    {
+      "type": "District_or_Region",
+      "id": "Ramanathapuram"
+    },
+    {
+      "type": "Scheme",
+      "id": "Integrated Pest Management Demonstration cum Training"
+    },
+    {
+      "type": "Scheme",
+      "id": "Tamil Nadu Agricultural Modernization and Water bodies Restoration Management (IAMWARM)"
+    },
+    {
+      "type": "District_or_Region",
+      "id": "Pudukkottai"
+    },
+    {
+      "id": "Rs.17,000"
+    },
+    {
+      "type": "Subsidy_or_Incentive",
+      "id": "100% subsidy"
+    },
+    {
+      "id": "All farmers through Water Users’ Association"
+    },
+    {
+      "type": "Scheme",
+      "id": "Seed Village Scheme"
+    },
+    {
+      "type": "Subsidy_or_Incentive",
+      "id": "Rs.6,000/-"
+    },
+    {
+      "type": "Contact_Official",
+      "id": "Assistant seed officer"
+    },
+    {
+      "type": "Component",
+      "id": "Foundation / Certified seeds of Paddy"
+    },
+    {
+      "type": "Component",
+      "id": "Three Days Training on seed production technology"
+    },
+    {
+      "id": "All farmers in the State"
+    },
+    {
+      "type": "Component",
+      "id": "Supply of Storage Bin"
+    },
+    {
+      "type": "Scheme",
+      "id": "National food security mission rice"
+    },
+    {
+      "type": "District_or_Region",
+      "id": "Ramnad"
+    },
+    {
+      "type": "District_or_Region",
+      "id": "Sivaganga"
+    },
+    {
+      "type": "Contact_Official",
+      "id": "Assistant seed officer /Deputy Agricultural Officer / Agricultural Officer at the Block Level"
+    },
+    {
+      "type": "Contact_Official",
+      "id": "The Assistant Director of Agriculture at the Block Level"
+    },
+    {
+      "type": "Contact_Official",
+      "id": "The Joint Director of Agriculture at the District Level"
+    },
+    {
+      "id": "50% cost for production of quality Seeds"
+    },
+    {
+      "id": "farmers who receive seeds from the department"
+    },
+    {
+      "id": "Rs.3000/- for 20 qtl bin and Rs.1500/- for 10 qtl. bin (or) 33% cost of bin"
+    },
+    {
+      "id": "Rs.2000/- for 20 qtl bin and Rs.1000/- for 10 qtl. bin (or) 25% cost of bin"
+    },
+    {
+      "id": "Inputs for the Demonstration on improved package of practice"
+    },
+    {
+      "id": "@ Rs.2500/- Demo of 0.4 ha or 50% cost"
+    },
+    {
+      "type": "Component",
+      "id": "Demonstration on improved package of practice"
+    },
+    {
+      "type": "Component",
+      "id": "Demonstration on SRI"
+    },
+    {
+      "type": "Component",
+      "id": "Demonstration on Hybrid rice technology"
+    },
+    {
+      "type": "Component",
+      "id": "Hybrid rice seeds"
+    },
+    {
+      "type": "Component",
+      "id": "Micro Nutrients"
+    },
+    {
+      "type": "Component",
+      "id": "Conoweeder and other Farm Implements"
+    },
+    {
+      "type": "Component",
+      "id": "Plant Protection Chemicals and Bio-Pesticides"
+    },
+    {
+      "type": "Component",
+      "id": "Transplanter"
+    },
+    {
+      "type": "District_or_Region",
+      "id": "National Food Security Mission Rice districts"
+    },
+    {
+      "id": "Rs.2500/- Demo of 0.4 ha or 50% cost whichever is less"
+    },
+    {
+      "id": "Rs.3000/- Demo of 0.4 ha or 50% cost whichever is less"
+    },
+    {
+      "id": "Rs.3000/- demo of 0.4 ha or 50% cost whichever is less"
+    },
+    {
+      "id": "Rs.1000/-qtl"
+    },
+    {
+      "id": "Rs.2000/-qtl or 50% cost whichever is less"
+    },
+    {
+      "id": "Rs.500/-ha or 50% cost whichever is less"
+    },
+    {
+      "id": "Rs.3000/- implement per farmer or 50% cost whichever is less"
+    },
+    {
+      "type": "Subsidy_or_Incentive",
+      "id": "50% subsidy or Rs.500/- ha whichever is less"
+    },
+    {
+      "id": "Rs.70,000/-(or) 50% cost whichever is less"
+    },
+    {
+      "type": "Scheme",
+      "id": "Agricultural Mechanisation Programme"
+    },
+    {
+      "type": "Subsidy_or_Incentive",
+      "id": "Rs.70,000/-"
+    },
+    {
+      "type": "Eligibility_Rule",
+      "id": "SF / MF / Women farmers"
+    },
+    {
+      "type": "Eligibility_Rule",
+      "id": "SC farmers"
+    },
+    {
+      "type": "Eligibility_Rule",
+      "id": "ST farmers"
+    },
+    {
+      "type": "Eligibility_Rule",
+      "id": "five hectare per farmer"
+    },
+    {
+      "type": "Contact_Official",
+      "id": "Assistant Seed Officer / Deputy Agricultural Officer / Agricultural Officer at the Block Level"
+    },
+    {
+      "type": "Contact_Official",
+      "id": "Assistant Executive Engineer, AED"
+    },
+    {
+      "type": "Contact_Official",
+      "id": "Executive Engineer, AED"
+    },
+    {
+      "type": "Contact_Official",
+      "id": "Superintending Engineer, AED"
+    },
+    {
+      "type": "Contact_Official",
+      "id": "Chief Engineer"
+    },
+    {
+      "id": "25% of the cost of machinery / implements or the ceiling limit prescribed by Government of India for each machinery / implement, whichever is less."
+    },
+    {
+      "type": "Scheme",
+      "id": "Land Development Scheme Area of operation"
+    },
+    {
+      "type": "District_or_Region",
+      "id": "All Districts"
+    },
+    {
+      "type": "Contact_Official",
+      "id": "Assistant Executive Engineer, AED in the Revenue Division"
+    },
+    {
+      "type": "Contact_Official",
+      "id": "Executive Engineer, AED in the District"
+    },
+    {
+      "type": "Contact_Official",
+      "id": "Superintending Engineer, AED in the Region"
+    },
+    {
+      "type": "Contact_Official",
+      "id": "Chief Engineer, Agricultural Engineering Department, Nandanam, Chennai-35"
+    },
+    {
+      "id": "Agricultural Engineering Department hires out machinery to farmers as per Government approved hire charges"
+    },
+    {
+      "type": "Eligibility_Rule",
+      "id": "Farmers of all categories"
+    },
+    {
+      "type": "Contact_Official",
+      "id": "Assistant Executive Engineer"
+    },
+    {
+      "type": "Contact_Official",
+      "id": "Executive Engineer"
+    },
+    {
+      "type": "Contact_Official",
+      "id": "Superintending Engineer"
+    },
+    {
+      "type": "Component",
+      "id": "Tractor"
+    },
+    {
+      "type": "Component",
+      "id": "Bulldozer"
+    },
+    {
+      "type": "Component",
+      "id": "Tractor mounted Combine Harvester"
+    },
+    {
+      "type": "Component",
+      "id": "Class crop Tiger Combine Harvesters rubber track type"
+    },
+    {
+      "type": "Scheme",
+      "id": "National Agriculture Development Programme (NADP)"
+    },
+    {
+      "type": "District_or_Region",
+      "id": "All Districts (except Chennai)"
+    },
+    {
+      "type": "Component",
+      "id": "Agricultural Mechanisation"
+    },
+    {
+      "type": "Component",
+      "id": "Dry Land Development"
+    },
+    {
+      "type": "Component",
+      "id": "Establishment of land resources inventory and GIS data base"
+    },
+    {
+      "type": "Subsidy_or_Incentive",
+      "id": "50% subsidy assistance"
+    },
+    {
+      "type": "Scheme",
+      "id": "Rain Water Harvesting and Runoff Management Programme"
+    },
+    {
+      "type": "Scheme",
+      "id": "NABARD assisted Rain Water Harvesting Programme"
+    },
+    {
+      "type": "Component",
+      "id": "mini combine harvester"
+    },
+    {
+      "type": "Component",
+      "id": "multi crop thrasher"
+    },
+    {
+      "type": "Component",
+      "id": "paddy transplanter"
+    },
+    {
+      "type": "Component",
+      "id": "power tiller"
+    },
+    {
+      "type": "Component",
+      "id": "rotavator"
+    },
+    {
+      "type": "Component",
+      "id": "cultivator"
+    },
+    {
+      "type": "Component",
+      "id": "offset disc harrow"
+    },
+    {
+      "type": "Component",
+      "id": "disc plough"
+    },
+    {
+      "type": "District_or_Region",
+      "id": "Nilgiris"
+    },
+    {
+      "type": "District_or_Region",
+      "id": "Kanchipuram"
+    },
+    {
+      "type": "District_or_Region",
+      "id": "Thiruvallur"
+    },
+    {
+      "type": "District_or_Region",
+      "id": "Villupuram"
+    },
+    {
+      "type": "District_or_Region",
+      "id": "Cuddalore"
+    },
+    {
+      "type": "District_or_Region",
+      "id": "Vellore"
+    },
+    {
+      "type": "District_or_Region",
+      "id": "Salem"
+    },
+    {
+      "type": "District_or_Region",
+      "id": "Erode"
+    },
+    {
+      "type": "District_or_Region",
+      "id": "Namakkal"
+    },
+    {
+      "type": "District_or_Region",
+      "id": "Trichy"
+    },
+    {
+      "type": "District_or_Region",
+      "id": "Perambalur"
+    },
+    {
+      "type": "District_or_Region",
+      "id": "Karur"
+    },
+    {
+      "type": "District_or_Region",
+      "id": "Dindigul"
+    },
+    {
+      "type": "District_or_Region",
+      "id": "Theni"
+    },
+    {
+      "type": "District_or_Region",
+      "id": "Virudhunagar"
+    },
+    {
+      "type": "District_or_Region",
+      "id": "Thoothukudi"
+    },
+    {
+      "id": "25% subsidy assistance"
+    },
+    {
+      "type": "District_or_Region",
+      "id": "Coimbatore"
+    },
+    {
+      "type": "Component",
+      "id": "Percolation ponds"
+    },
+    {
+      "type": "Component",
+      "id": "Major check dams"
+    },
+    {
+      "type": "Component",
+      "id": "Medium check dams"
+    },
+    {
+      "type": "Component",
+      "id": "Minor check dams"
+    },
+    {
+      "type": "Component",
+      "id": "Farm Ponds"
+    },
+    {
+      "type": "Component",
+      "id": "Rejuvenation of unused wells"
+    },
+    {
+      "type": "Component",
+      "id": "Village tanks / Ooranies"
+    },
+    {
+      "type": "Subsidy_or_Incentive",
+      "id": "100% grant"
+    },
+    {
+      "type": "Subsidy_or_Incentive",
+      "id": "10% contribution"
+    },
+    {
+      "type": "Subsidy_or_Incentive",
+      "id": "5% contribution"
+    },
+    {
+      "type": "Subsidy_or_Incentive",
+      "id": "90% subsidy"
+    },
+    {
+      "type": "Subsidy_or_Incentive",
+      "id": "10% beneficiary share"
+    },
+    {
+      "id": "Programme"
+    },
+    {
+      "type": "Scheme",
+      "id": "Replacement of old Pumpsets with new Pumpsets"
+    },
+    {
+      "type": "Eligibility_Rule",
+      "id": "SC/ST Farmers"
+    },
+    {
+      "type": "Eligibility_Rule",
+      "id": "Other Farmers"
+    },
+    {
+      "type": "Contact_Official",
+      "id": "Executive Engineer , AED in the District"
+    },
+    {
+      "type": "Contact_Official",
+      "id": "Superintending Engineer , AED in the Region"
+    },
+    {
+      "type": "Component",
+      "id": "Pump sets below 5 HP"
+    },
+    {
+      "id": "Phone 2435 2686 , 2435 2622"
+    },
+    {
+      "type": "Component",
+      "id": "Pump sets of 5 HP & above"
+    },
+    {
+      "type": "Component",
+      "id": "Cost of renewal of panel and other electrical accessories"
+    },
+    {
+      "type": "District_or_Region",
+      "id": "Tamil Nadu"
+    },
+    {
+      "id": "farmers having agricultural wells with old, inefficient Electrical pump sets"
+    },
+    {
+      "type": "Scheme",
+      "id": "SRI Promotion Scheme"
+    },
+    {
+      "type": "Component",
+      "id": "Seeds and other key inputs"
+    },
+    {
+      "type": "Component",
+      "id": "Conoweeder and Marker"
+    },
+    {
+      "type": "Component",
+      "id": "Women Self Help Groups"
+    },
+    {
+      "type": "District_or_Region",
+      "id": "Kanyakumari"
+    },
+    {
+      "type": "District_or_Region",
+      "id": "TANWABE / SHG Women Groups"
+    },
+    {
+      "type": "Contact_Official",
+      "id": "Chief Engineer, Agricultural Engineering Department"
+    },
+    {
+      "id": "Farmers of all districts adopting SRI except Chennai, The Nilgiris and Kanyakumari"
+    },
+    {
+      "id": "3000 TANWABE / SHG Women Groups of all districts except Chennai and The Nilgiris"
+    },
+    {
+      "type": "Scheme",
+      "id": "Crop Insurance Scheme"
+    },
+    {
+      "type": "District_or_Region",
+      "id": "Kerala"
+    },
+    {
+      "type": "Contact_Official",
+      "id": "Agriculture Department"
+    },
+    {
+      "type": "Subsidy_or_Incentive",
+      "id": "Rs.100.00 lakhs"
+    },
+    {
+      "type": "Eligibility_Rule",
+      "id": "Farmers"
+    },
+    {
+      "type": "Scheme",
+      "id": "National Agricultural Insurance Scheme (NAIS)"
+    },
+    {
+      "type": "Eligibility_Rule",
+      "id": "Any farmer"
+    },
+    {
+      "type": "Contact_Official",
+      "id": "Agriculture department"
+    },
+    {
+      "type": "Contact_Official",
+      "id": "local self government institutions"
+    },
+    {
+      "type": "Entity",
+      "id": "Agricultural Insurance Corporation"
+    },
+    {
+      "type": "Component",
+      "id": "Coconut Crop Insurance Scheme"
+    },
+    {
+      "type": "Commodity",
+      "id": "Paddy"
+    },
+    {
+      "type": "Eligibility_Rule",
+      "id": "Banana"
+    },
+    {
+      "type": "Eligibility_Rule",
+      "id": "Tapioca"
+    },
+    {
+      "type": "Eligibility_Rule",
+      "id": "Ginger"
+    },
+    {
+      "type": "Eligibility_Rule",
+      "id": "Turmeric"
+    },
+    {
+      "type": "Eligibility_Rule",
+      "id": "Pineapple"
+    },
+    {
+      "type": "Subsidy_or_Incentive",
+      "id": "Rs. 200 lakhs"
+    },
+    {
+      "id": "Rs. 0.25 crores"
+    },
+    {
+      "id": "Both: Central & State Government"
+    },
+    {
+      "type": "Scheme",
+      "id": "Coconut Crop Insurance"
+    },
+    {
+      "type": "Component",
+      "id": "NAIS"
+    },
+    {
+      "type": "Scheme",
+      "id": "Schemes for Integrated Pest Management System"
+    },
+    {
+      "type": "Entity",
+      "id": "State Government"
+    },
+    {
+      "id": "100% by State Government"
+    },
+    {
+      "type": "Scheme",
+      "id": "Integrated Pest Management Scheme"
+    },
+    {
+      "type": "Contact_Official",
+      "id": "Department of Agriculture"
+    },
+    {
+      "id": "Rs. 50.00 lakh"
+    },
+    {
+      "type": "Scheme",
+      "id": "Sustainable Development of Rice Based Farming System"
+    },
+    {
+      "type": "Entity",
+      "id": "Kudumbasree"
+    },
+    {
+      "type": "Entity",
+      "id": "self help group of rural women"
+    },
+    {
+      "type": "Entity",
+      "id": "local self governments"
+    },
+    {
+      "type": "Entity",
+      "id": "research institutions"
+    },
+    {
+      "type": "Entity",
+      "id": "financial institutions"
+    },
+    {
+      "type": "Entity",
+      "id": "Group farming samithies/Padasekhara samithies"
+    },
+    {
+      "type": "Subsidy_or_Incentive",
+      "id": "Rs.2300.00 lakhs"
+    },
+    {
+      "id": "increase average productivity of rice to around 3 tonnes per hectre"
+    },
+    {
+      "type": "Scheme",
+      "id": "Rashtriya Krishi Vikas Yojana (RKVY)"
+    },
+    {
+      "type": "Eligibility_Rule",
+      "id": "Any farmer engaged in cultivation of rice"
+    },
+    {
+      "type": "Contact_Official",
+      "id": "Local Self Government Institutions"
+    },
+    {
+      "type": "Entity",
+      "id": "Central Government"
+    },
+    {
+      "type": "Scheme",
+      "id": "Government of Kerala"
+    },
+    {
+      "id": "100% Grant"
+    },
+    {
+      "type": "Scheme",
+      "id": "State Agricultural Scheme"
+    },
+    {
+      "type": "Beneficiary",
+      "id": "Individual"
+    },
+    {
+      "type": "Beneficiary",
+      "id": "Family"
+    },
+    {
+      "type": "Beneficiary",
+      "id": "Community"
+    },
+    {
+      "type": "Beneficiary",
+      "id": "Women"
+    },
+    {
+      "type": "Subsidy_or_Incentive",
+      "id": "Material"
+    },
+    {
+      "type": "Subsidy_or_Incentive",
+      "id": "Loan"
+    },
+    {
+      "type": "Subsidy_or_Incentive",
+      "id": "Subsidy"
+    },
+    {
+      "type": "Contact_Official",
+      "id": "Local Self Governments"
+    },
+    {
+      "id": "Rs.6011.10 lakhs"
+    },
+    {
+      "type": "Component",
+      "id": "Seed production programmes"
+    },
+    {
+      "type": "Component",
+      "id": "Land and other infrastructure development"
+    },
+    {
+      "type": "Component",
+      "id": "Assistance for purchase of HYV seed"
+    },
+    {
+      "type": "Component",
+      "id": "Assistance for soil ameliorants"
+    },
+    {
+      "type": "Component",
+      "id": "Plant protection in rice"
+    },
+    {
+      "type": "Component",
+      "id": "Promotion of INM in rice"
+    },
+    {
+      "type": "Component",
+      "id": "Assistance for seedicides"
+    },
+    {
+      "type": "District_or_Region",
+      "id": "Karnataka"
+    },
+    {
+      "type": "Contact_Official",
+      "id": "Department of Agriculture and Cooperation"
+    },
+    {
+      "type": "Scheme",
+      "id": "Minikit Programme for Rice"
+    },
+    {
+      "id": "insurance coverage and financial support"
+    },
+    {
+      "type": "Eligibility_Rule",
+      "id": "farmers"
+    },
+    {
+      "id": "newly released hybrid/high yielding varieties"
+    },
+    {
+      "type": "Scheme",
+      "id": "Integrated Pest Management"
+    },
+    {
+      "type": "Contact_Official",
+      "id": "Plant Protection Adviser"
+    },
+    {
+      "type": "Contact_Official",
+      "id": "State Departments of Agriculture"
+    },
+    {
+      "id": "farming community"
+    },
+    {
+      "type": "Scheme",
+      "id": "Gramin Bhandaran Yojna"
+    },
+    {
+      "type": "Contact_Official",
+      "id": "Protection, Quarantine & Storage, Govt. of the India"
+    },
+    {
+      "type": "District_or_Region",
+      "id": "Haryana"
+    },
+    {
+      "id": "scientific storage capacity"
+    },
+    {
+      "id": "grading, standardization and quality control"
+    },
+    {
+      "id": "pledge financing and marketing credit"
+    },
+    {
+      "id": "group of financial institutions/banks"
+    },
+    {
+      "type": "Scheme",
+      "id": "Pledge Loan Scheme"
+    },
+    {
+      "type": "Subsidy_or_Incentive",
+      "id": "Rs. 50,000-00"
+    },
+    {
+      "type": "Subsidy_or_Incentive",
+      "id": "60% of the value of the agricultural produce"
+    },
+    {
+      "type": "Subsidy_or_Incentive",
+      "id": "8%"
+    },
+    {
+      "type": "Subsidy_or_Incentive",
+      "id": "12.5%"
+    },
+    {
+      "type": "Eligibility_Rule",
+      "id": "90 days"
+    },
+    {
+      "type": "District_or_Region",
+      "id": "132 markets"
+    },
+    {
+      "type": "Scheme",
+      "id": "National Agriculture Policy"
+    },
+    {
+      "type": "Scheme",
+      "id": "Task Force on Agricultural Credit"
+    },
+    {
+      "type": "Component",
+      "id": "CropLoan"
+    },
+    {
+      "type": "Subsidy_or_Incentive",
+      "id": "Short term and medium term loans"
+    },
+    {
+      "type": "Scheme",
+      "id": "Produce Marketing Loan"
+    },
+    {
+      "type": "Scheme",
+      "id": "Kisan Credit Card Scheme (KCCS)"
+    },
+    {
+      "type": "Subsidy_or_Incentive",
+      "id": "Rs. 3000/-"
+    },
+    {
+      "type": "Subsidy_or_Incentive",
+      "id": "Rs. 50,000"
+    },
+    {
+      "type": "Scheme",
+      "id": "Kisan Credit Card"
+    },
+    {
+      "type": "Scheme",
+      "id": "Agricultural Term Loan"
+    },
+    {
+      "type": "Subsidy_or_Incentive",
+      "id": "Rs. 25,000"
+    },
+    {
+      "id": "land development, minor irrigation, farm mechanization, plantation and horticulture, dairying, poultry, sericulture, dry land / waste land development schemes"
+    },
+    {
+      "id": "direct finance to farmers"
+    },
+    {
+      "type": "Scheme",
+      "id": "Integrated Cereal Development Programme (ICDP)-Rice"
+    },
+    {
+      "type": "Component",
+      "id": "Field Demonstration"
+    },
+    {
+      "type": "Component",
+      "id": "Farmers Field School"
+    },
+    {
+      "type": "Component",
+      "id": "IPM Demonstration"
+    },
+    {
+      "type": "Component",
+      "id": "Seed Distribution"
+    },
+    {
+      "type": "Component",
+      "id": "Farmers Training"
+    },
+    {
+      "type": "Component",
+      "id": "Sprayer P.P. Equipment"
+    },
+    {
+      "type": "Component",
+      "id": "Hand Tool"
+    },
+    {
+      "type": "Component",
+      "id": "Farm Implements"
+    },
+    {
+      "type": "Component",
+      "id": "Power Tiller"
+    },
+    {
+      "type": "Eligibility_Rule",
+      "id": "All Categories of Farmers"
+    },
+    {
+      "type": "Beneficiary",
+      "id": "other"
+    },
+    {
+      "id": "Subsidy on various components"
+    },
+    {
+      "id": "Subsidy on certified quality seeds"
+    },
+    {
+      "id": "Subsidy on IPM demonstrations"
+    },
+    {
+      "type": "Entity",
+      "id": "Department of Agriculture & Cooperation"
+    },
+    {
+      "type": "Contact_Official",
+      "id": "District Agriculture Officer"
+    },
+    {
+      "type": "Component",
+      "id": "Plant Protection Equipments"
+    },
+    {
+      "type": "Component",
+      "id": "certified quality seeds"
+    },
+    {
+      "type": "Component",
+      "id": "IPM demonstrations"
+    },
+    {
+      "id": "25% of the cost"
+    },
+    {
+      "id": "present subsidy level approved under the schemes"
+    },
+    {
+      "id": "All states"
+    },
+    {
+      "id": "India"
+    },
+    {
+      "type": "Scheme",
+      "id": "Minimum Support Price Scheme"
+    },
+    {
+      "type": "Subsidy_or_Incentive",
+      "id": "Minimum support price"
+    },
+    {
+      "type": "Contact_Official",
+      "id": "National Agricultural Co-operative Marketing Federation (NAFED)"
+    },
+    {
+      "type": "Contact_Official",
+      "id": "Commission for Agricultural Costs and Prices (CACP)"
+    },
+    {
+      "type": "Contact_Official",
+      "id": "General Insurance Corporation of India (GIC)"
+    },
+    {
+      "type": "Eligibility_Rule",
+      "id": "small and marginal farmers"
+    },
+    {
+      "id": "50 percent in premium"
+    }
+  ],
+  "edges": [
+    {
+      "relation": "HAS_COMPONENT",
+      "evidence": "Assistance to the farmers for quality seed production",
+      "chunk_id": 7,
+      "source": "Assistance to the farmers for quality seed production",
+      "target": "Seed Multiplication Scheme of Paddy",
+      "key": 0
+    },
+    {
+      "relation": "OFFERS_SUBSIDY",
+      "evidence": "Premium for the production of Certified class seeds Rs.2/- per Kg of seed",
+      "chunk_id": 7,
+      "source": "Seed Multiplication Scheme of Paddy",
+      "target": "Rs.2/- per Kg of seed",
+      "key": 0
+    },
+    {
+      "relation": "REQUIRES_ELIGIBILITY",
+      "evidence": "All farmers who produce and supply the seeds to the Department of Agriculture on Contract basis are eligible to enroll and register their seed farms under this programme.",
+      "chunk_id": 7,
+      "source": "Seed Multiplication Scheme of Paddy",
+      "target": "All farmers who produce and supply the seeds to the Department of Agriculture on Contract basis",
+      "key": 0
+    },
+    {
+      "relation": "CONTACT_OFFICER",
+      "evidence": "Officer to be Contacted: Assistant Agricultural officer at the Village Level",
+      "chunk_id": 7,
+      "source": "Seed Multiplication Scheme of Paddy",
+      "target": "Assistant Agricultural officer at the Village Level",
+      "key": 0
+    },
+    {
+      "relation": "OFFERS_SUBSIDY",
+      "evidence": "Paddy Premium for the production of Certified class seeds Rs.2/- per Kg of seed",
+      "chunk_id": 8,
+      "source": "Paddy Premium",
+      "target": "Rs.2/- per Kg of seed",
+      "key": 0
+    },
+    {
+      "relation": "REQUIRES_ELIGIBILITY",
+      "evidence": "Preference will be given to farm women groups",
+      "chunk_id": 8,
+      "source": "Paddy Premium",
+      "target": "farm women groups",
+      "key": 0
+    },
+    {
+      "relation": "REQUIRES_ELIGIBILITY",
+      "evidence": "Preference will be given to Farmers Interest Groups",
+      "chunk_id": 8,
+      "source": "Paddy Premium",
+      "target": "Farmers Interest Groups",
+      "key": 0
+    },
+    {
+      "relation": "CONTACT_OFFICER",
+      "evidence": "Assistant Agricultural officer at the Village Level",
+      "chunk_id": 8,
+      "source": "Paddy Premium",
+      "target": "Assistant Agricultural officer at the Village Level",
+      "key": 0
+    },
+    {
+      "relation": "CONTACT_OFFICER",
+      "evidence": "Assistant Seed Officer",
+      "chunk_id": 8,
+      "source": "Paddy Premium",
+      "target": "Assistant Seed Officer",
+      "key": 0
+    },
+    {
+      "relation": "CONTACT_OFFICER",
+      "evidence": "Deputy Agricultural Officer",
+      "chunk_id": 8,
+      "source": "Paddy Premium",
+      "target": "Deputy Agricultural Officer",
+      "key": 0
+    },
+    {
+      "relation": "CONTACT_OFFICER",
+      "evidence": "Agricultural Officer at the Block Level",
+      "chunk_id": 8,
+      "source": "Paddy Premium",
+      "target": "Agricultural Officer at the Block Level",
+      "key": 0
+    },
+    {
+      "relation": "CONTACT_OFFICER",
+      "evidence": "Assistant Director of Agriculture at the Block Level",
+      "chunk_id": 8,
+      "source": "Paddy Premium",
+      "target": "Assistant Director of Agriculture at the Block Level",
+      "key": 0
+    },
+    {
+      "relation": "CONTACT_OFFICER",
+      "evidence": "Joint Director of Agriculture at the District Level",
+      "chunk_id": 8,
+      "source": "Paddy Premium",
+      "target": "Joint Director of Agriculture at the District Level",
+      "key": 0
+    },
+    {
+      "relation": "HAS_COMPONENT",
+      "evidence": "Assistance to farmers for increasing the crop productivity Macro Management Mode Schemes",
+      "chunk_id": 8,
+      "source": "Macro Management Mode Schemes",
+      "target": "Cereals Development Programme - Paddy",
+      "key": 0
+    },
+    {
+      "relation": "HAS_COMPONENT",
+      "evidence": "Quality seed Distribution through seed village concept",
+      "chunk_id": 9,
+      "source": "Cereals Development Programme - Paddy",
+      "target": "Quality seed Distribution through seed village concept",
+      "key": 0
+    },
+    {
+      "relation": "HAS_COMPONENT",
+      "evidence": "Demonstrations on System of Rice Intensification",
+      "chunk_id": 9,
+      "source": "Cereals Development Programme - Paddy",
+      "target": "Demonstrations on System of Rice Intensification",
+      "key": 0
+    },
+    {
+      "relation": "REQUIRES_ELIGIBILITY",
+      "evidence": "All farmers are eligible to avail the subsidy under this scheme.",
+      "chunk_id": 9,
+      "source": "Cereals Development Programme - Paddy",
+      "target": "All farmers",
+      "key": 0
+    },
+    {
+      "relation": "REQUIRES_ELIGIBILITY",
+      "evidence": "Preference will be given to Small/Marginal women farmers",
+      "chunk_id": 9,
+      "source": "Cereals Development Programme - Paddy",
+      "target": "Small/Marginal women farmers",
+      "key": 0
+    },
+    {
+      "relation": "REQUIRES_ELIGIBILITY",
+      "evidence": "30% flow will be assured to SC/ST",
+      "chunk_id": 9,
+      "source": "Cereals Development Programme - Paddy",
+      "target": "30% flow to SC/ST",
+      "key": 0
+    },
+    {
+      "relation": "EXCLUDES_DISTRICT",
+      "evidence": "This Scheme is in operation in all the districts of the state except Chennai",
+      "chunk_id": 9,
+      "source": "Cereals Development Programme - Paddy",
+      "target": "Chennai",
+      "key": 0
+    },
+    {
+      "relation": "EXCLUDES_DISTRICT",
+      "evidence": "This Scheme is in operation in all the districts of the state except The Nilgiris",
+      "chunk_id": 9,
+      "source": "Cereals Development Programme - Paddy",
+      "target": "The Nilgiris",
+      "key": 0
+    },
+    {
+      "relation": "EXCLUDES_DISTRICT",
+      "evidence": "except ... NFSM rice implementing districts of Nagapattinam",
+      "chunk_id": 9,
+      "source": "Cereals Development Programme - Paddy",
+      "target": "Nagapattinam",
+      "key": 0
+    },
+    {
+      "relation": "EXCLUDES_DISTRICT",
+      "evidence": "except ... NFSM rice implementing districts of Tiruvarur",
+      "chunk_id": 9,
+      "source": "Cereals Development Programme - Paddy",
+      "target": "Tiruvarur",
+      "key": 0
+    },
+    {
+      "relation": "EXCLUDES_DISTRICT",
+      "evidence": "except ... NFSM rice implementing districts of Sivagangai",
+      "chunk_id": 9,
+      "source": "Cereals Development Programme - Paddy",
+      "target": "Sivagangai",
+      "key": 0
+    },
+    {
+      "relation": "EXCLUDES_DISTRICT",
+      "evidence": "except ... NFSM rice implementing districts of Ramanathapuram",
+      "chunk_id": 9,
+      "source": "Cereals Development Programme - Paddy",
+      "target": "Ramanathapuram",
+      "key": 0
+    },
+    {
+      "relation": "CONTACT_OFFICER",
+      "evidence": "Assistant Agricultural officer at the Village Level",
+      "chunk_id": 9,
+      "source": "Cereals Development Programme - Paddy",
+      "target": "Assistant Agricultural officer at the Village Level",
+      "key": 0
+    },
+    {
+      "relation": "OFFERS_SUBSIDY",
+      "evidence": "A subsidy of Rs.5 per kg of paddy seeds will be allowed",
+      "chunk_id": 9,
+      "source": "Quality seed Distribution through seed village concept",
+      "target": "Rs.5 per kg",
+      "key": 0
+    },
+    {
+      "relation": "OFFERS_SUBSIDY",
+      "evidence": "Subsidy of Rs 3000 per demonstration of 0.4 Ha each.",
+      "chunk_id": 9,
+      "source": "Demonstrations on System of Rice Intensification",
+      "target": "Rs 3000 per demonstration of 0.4 Ha",
+      "key": 0
+    },
+    {
+      "relation": "EXCLUDES_DISTRICT",
+      "evidence": "in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts",
+      "chunk_id": 13,
+      "source": "Nagapattinam",
+      "target": "National Food Security Mission Rice districts",
+      "key": 0
+    },
+    {
+      "relation": "OFFERS_SUBSIDY",
+      "evidence": "A lumpsum provision of Rs.17,000 includes Honororium, Training material and conduct of field days",
+      "chunk_id": 10,
+      "source": "Integrated Pest Management Demonstration cum Training",
+      "target": "Rs.17,000",
+      "key": 0
+    },
+    {
+      "relation": "OFFERS_SUBSIDY",
+      "evidence": "100% subsidy (or) Rs.6,000/-",
+      "chunk_id": 10,
+      "source": "Tamil Nadu Agricultural Modernization and Water bodies Restoration Management (IAMWARM)",
+      "target": "100% subsidy",
+      "key": 0
+    },
+    {
+      "relation": "REQUIRES_ELIGIBILITY",
+      "evidence": "All farmers through Water Users’ Association in the respective phase I (2007-08), Phase II (2008-09), Phase III (2009-10) are benefited under this scheme.",
+      "chunk_id": 10,
+      "source": "Tamil Nadu Agricultural Modernization and Water bodies Restoration Management (IAMWARM)",
+      "target": "All farmers through Water Users’ Association",
+      "key": 0
+    },
+    {
+      "relation": "EXCLUDES_DISTRICT",
+      "evidence": "This Scheme is in operation in all the districts of the state except Chennai",
+      "chunk_id": 10,
+      "source": "Tamil Nadu Agricultural Modernization and Water bodies Restoration Management (IAMWARM)",
+      "target": "Chennai",
+      "key": 0
+    },
+    {
+      "relation": "EXCLUDES_DISTRICT",
+      "evidence": "This Scheme is in operation in all the districts of the state except The Nilgiris",
+      "chunk_id": 10,
+      "source": "Tamil Nadu Agricultural Modernization and Water bodies Restoration Management (IAMWARM)",
+      "target": "The Nilgiris",
+      "key": 0
+    },
+    {
+      "relation": "EXCLUDES_DISTRICT",
+      "evidence": "except Nagapattinam",
+      "chunk_id": 10,
+      "source": "Tamil Nadu Agricultural Modernization and Water bodies Restoration Management (IAMWARM)",
+      "target": "Nagapattinam",
+      "key": 0
+    },
+    {
+      "relation": "EXCLUDES_DISTRICT",
+      "evidence": "except Tiruvarur",
+      "chunk_id": 10,
+      "source": "Tamil Nadu Agricultural Modernization and Water bodies Restoration Management (IAMWARM)",
+      "target": "Tiruvarur",
+      "key": 0
+    },
+    {
+      "relation": "EXCLUDES_DISTRICT",
+      "evidence": "except Sivagangai",
+      "chunk_id": 10,
+      "source": "Tamil Nadu Agricultural Modernization and Water bodies Restoration Management (IAMWARM)",
+      "target": "Sivagangai",
+      "key": 0
+    },
+    {
+      "relation": "EXCLUDES_DISTRICT",
+      "evidence": "except Ramanathapuram",
+      "chunk_id": 10,
+      "source": "Tamil Nadu Agricultural Modernization and Water bodies Restoration Management (IAMWARM)",
+      "target": "Ramanathapuram",
+      "key": 0
+    },
+    {
+      "relation": "EXCLUDES_DISTRICT",
+      "evidence": "except Pudukkottai",
+      "chunk_id": 10,
+      "source": "Tamil Nadu Agricultural Modernization and Water bodies Restoration Management (IAMWARM)",
+      "target": "Pudukkottai",
+      "key": 0
+    },
+    {
+      "relation": "OFFERS_SUBSIDY",
+      "evidence": "100% subsidy (or) Rs.6,000/-",
+      "chunk_id": 11,
+      "source": "Seed Village Scheme",
+      "target": "100% subsidy",
+      "key": 0
+    },
+    {
+      "relation": "HAS_COMPONENT",
+      "evidence": "Distribution of Foundation / Certified seeds of Paddy at 50% cost",
+      "chunk_id": 11,
+      "source": "Seed Village Scheme",
+      "target": "Foundation / Certified seeds of Paddy",
+      "key": 0
+    },
+    {
+      "relation": "HAS_COMPONENT",
+      "evidence": "Three Days Training on seed production technology",
+      "chunk_id": 11,
+      "source": "Seed Village Scheme",
+      "target": "Three Days Training on seed production technology",
+      "key": 0
+    },
+    {
+      "relation": "REQUIRES_ELIGIBILITY",
+      "evidence": "All the farmers in the State who are willing to produce quality seeds",
+      "chunk_id": 11,
+      "source": "Seed Village Scheme",
+      "target": "All farmers in the State",
+      "key": 0
+    },
+    {
+      "relation": "OFFERS_SUBSIDY",
+      "evidence": "@ 50% cost for production of quality Seeds",
+      "chunk_id": 12,
+      "source": "Three Days Training on seed production technology",
+      "target": "50% cost for production of quality Seeds",
+      "key": 0
+    },
+    {
+      "relation": "REQUIRES_ELIGIBILITY",
+      "evidence": "to farmers who receive seeds from the department",
+      "chunk_id": 12,
+      "source": "Three Days Training on seed production technology",
+      "target": "farmers who receive seeds from the department",
+      "key": 0
+    },
+    {
+      "relation": "OFFERS_SUBSIDY",
+      "evidence": "Rs.3000/- for 20 qtl bin and Rs.1500/- for 10 qtl. bin (or) 33% cost of bin",
+      "chunk_id": 12,
+      "source": "Supply of Storage Bin",
+      "target": "Rs.3000/- for 20 qtl bin and Rs.1500/- for 10 qtl. bin (or) 33% cost of bin",
+      "key": 0
+    },
+    {
+      "relation": "OFFERS_SUBSIDY",
+      "evidence": "Rs.2000/- for 20 qtl bin and Rs.1000/- for 10 qtl. bin (or) 25% cost of bin",
+      "chunk_id": 12,
+      "source": "Supply of Storage Bin",
+      "target": "Rs.2000/- for 20 qtl bin and Rs.1000/- for 10 qtl. bin (or) 25% cost of bin",
+      "key": 0
+    },
+    {
+      "relation": "APPLICABLE_IN",
+      "evidence": "operated in Nagapattinam",
+      "chunk_id": 12,
+      "source": "National food security mission rice",
+      "target": "Nagapattinam",
+      "key": 0
+    },
+    {
+      "relation": "APPLICABLE_IN",
+      "evidence": "operated in Pudukkottai",
+      "chunk_id": 12,
+      "source": "National food security mission rice",
+      "target": "Pudukkottai",
+      "key": 0
+    },
+    {
+      "relation": "APPLICABLE_IN",
+      "evidence": "operated in Ramnad",
+      "chunk_id": 12,
+      "source": "National food security mission rice",
+      "target": "Ramnad",
+      "key": 0
+    },
+    {
+      "relation": "APPLICABLE_IN",
+      "evidence": "operated in Sivaganga",
+      "chunk_id": 12,
+      "source": "National food security mission rice",
+      "target": "Sivaganga",
+      "key": 0
+    },
+    {
+      "relation": "APPLICABLE_IN",
+      "evidence": "operated in Tiruvarur",
+      "chunk_id": 12,
+      "source": "National food security mission rice",
+      "target": "Tiruvarur",
+      "key": 0
+    },
+    {
+      "relation": "HAS_COMPONENT",
+      "evidence": "Inputs for the Demonstration on improved package of practice",
+      "chunk_id": 12,
+      "source": "National food security mission rice",
+      "target": "Inputs for the Demonstration on improved package of practice",
+      "key": 0
+    },
+    {
+      "relation": "OFFERS_SUBSIDY",
+      "evidence": "@ Rs.2500/- Demo of 0.4 ha or 50% cost",
+      "chunk_id": 12,
+      "source": "Inputs for the Demonstration on improved package of practice",
+      "target": "@ Rs.2500/- Demo of 0.4 ha or 50% cost",
+      "key": 0
+    },
+    {
+      "relation": "OFFERS_SUBSIDY",
+      "evidence": "Inputs for the Demonstration on improved package of practice @ Rs.2500/- Demo of 0.4 ha or 50% cost whichever is less",
+      "chunk_id": 13,
+      "source": "Demonstration on improved package of practice",
+      "target": "Rs.2500/- Demo of 0.4 ha or 50% cost whichever is less",
+      "key": 0
+    },
+    {
+      "relation": "OFFERS_SUBSIDY",
+      "evidence": "Inputs for the Demonstration on SRI @ Rs.3000/- Demo of 0.4 ha or 50% cost whichever is less",
+      "chunk_id": 13,
+      "source": "Demonstration on SRI",
+      "target": "Rs.3000/- Demo of 0.4 ha or 50% cost whichever is less",
+      "key": 0
+    },
+    {
+      "relation": "OFFERS_SUBSIDY",
+      "evidence": "Inputs for the Demonstration on Hybrid rice technology @ Rs.3000/- demo of 0.4 ha or 50% cost whichever is less",
+      "chunk_id": 13,
+      "source": "Demonstration on Hybrid rice technology",
+      "target": "Rs.3000/- demo of 0.4 ha or 50% cost whichever is less",
+      "key": 0
+    },
+    {
+      "relation": "OFFERS_SUBSIDY",
+      "evidence": "Production incentive Hybrid rice seeds @ Rs.1000/-qtl",
+      "chunk_id": 13,
+      "source": "Hybrid rice seeds",
+      "target": "Rs.1000/-qtl",
+      "key": 0
+    },
+    {
+      "relation": "OFFERS_SUBSIDY",
+      "evidence": "Distribution subsidy of Hybrid rice seeds @ Rs.2000/-qtl or 50% cost whichever is less",
+      "chunk_id": 13,
+      "source": "Hybrid rice seeds",
+      "target": "Rs.2000/-qtl or 50% cost whichever is less",
+      "key": 0
+    },
+    {
+      "relation": "OFFERS_SUBSIDY",
+      "evidence": "Incentives for Micro Nutrients @ Rs.500/-ha or 50% cost whichever is less",
+      "chunk_id": 13,
+      "source": "Micro Nutrients",
+      "target": "Rs.500/-ha or 50% cost whichever is less",
+      "key": 0
+    },
+    {
+      "relation": "OFFERS_SUBSIDY",
+      "evidence": "Incentives for Conoweeder and other Farm Implements @ Rs.3000/- implement per farmer or 50% cost whichever is less",
+      "chunk_id": 13,
+      "source": "Conoweeder and other Farm Implements",
+      "target": "Rs.3000/- implement per farmer or 50% cost whichever is less",
+      "key": 0
+    },
+    {
+      "relation": "OFFERS_SUBSIDY",
+      "evidence": "Plant Protection Chemicals and Bio-Pesticides @ of 50% subsidy or Rs.500/- ha whichever is less",
+      "chunk_id": 13,
+      "source": "Plant Protection Chemicals and Bio-Pesticides",
+      "target": "50% subsidy or Rs.500/- ha whichever is less",
+      "key": 0
+    },
+    {
+      "relation": "OFFERS_SUBSIDY",
+      "evidence": "Distribution of Transplanter at Rs.70,000/-(or) 50% cost whichever is less",
+      "chunk_id": 13,
+      "source": "Transplanter",
+      "target": "Rs.70,000/-(or) 50% cost whichever is less",
+      "key": 0
+    },
+    {
+      "relation": "REQUIRES_ELIGIBILITY",
+      "evidence": "All farmers in the National Food Security Mission Rice districts.",
+      "chunk_id": 13,
+      "source": "National Food Security Mission Rice districts",
+      "target": "All farmers",
+      "key": 0
+    },
+    {
+      "relation": "HAS_COMPONENT",
+      "evidence": "Distribution of Transplanter at Rs.70,000/-(or) 50% cost whichever is less",
+      "chunk_id": 14,
+      "source": "Agricultural Mechanisation Programme",
+      "target": "Transplanter",
+      "key": 0
+    },
+    {
+      "relation": "OFFERS_SUBSIDY",
+      "evidence": "50% subsidy or Rs.500/- ha whichever is less",
+      "chunk_id": 14,
+      "source": "Agricultural Mechanisation Programme",
+      "target": "50% subsidy or Rs.500/- ha whichever is less",
+      "key": 0
+    },
+    {
+      "relation": "REQUIRES_ELIGIBILITY",
+      "evidence": "33% of the allocation to SF / MF / Women farmers",
+      "chunk_id": 14,
+      "source": "Agricultural Mechanisation Programme",
+      "target": "SF / MF / Women farmers",
+      "key": 0
+    },
+    {
+      "relation": "REQUIRES_ELIGIBILITY",
+      "evidence": "16% of the total allocation to SC farmers",
+      "chunk_id": 14,
+      "source": "Agricultural Mechanisation Programme",
+      "target": "SC farmers",
+      "key": 0
+    },
+    {
+      "relation": "REQUIRES_ELIGIBILITY",
+      "evidence": "8% to ST farmers",
+      "chunk_id": 14,
+      "source": "Agricultural Mechanisation Programme",
+      "target": "ST farmers",
+      "key": 0
+    },
+    {
+      "relation": "REQUIRES_ELIGIBILITY",
+      "evidence": "Assistance limited to five hectare per farmer",
+      "chunk_id": 14,
+      "source": "Agricultural Mechanisation Programme",
+      "target": "five hectare per farmer",
+      "key": 0
+    },
+    {
+      "relation": "APPLICABLE_IN",
+      "evidence": "All farmers in the National Food Security Mission Rice districts",
+      "chunk_id": 14,
+      "source": "Agricultural Mechanisation Programme",
+      "target": "National Food Security Mission Rice districts",
+      "key": 0
+    },
+    {
+      "relation": "CONTACT_OFFICER",
+      "evidence": "Assistant Agricultural officer at the Village Level",
+      "chunk_id": 14,
+      "source": "Agricultural Mechanisation Programme",
+      "target": "Assistant Agricultural officer at the Village Level",
+      "key": 0
+    },
+    {
+      "relation": "CONTACT_OFFICER",
+      "evidence": "Assistant Seed Officer / Deputy Agricultural Officer / Agricultural Officer at the Block Level",
+      "chunk_id": 14,
+      "source": "Agricultural Mechanisation Programme",
+      "target": "Assistant Seed Officer / Deputy Agricultural Officer / Agricultural Officer at the Block Level",
+      "key": 0
+    },
+    {
+      "relation": "CONTACT_OFFICER",
+      "evidence": "The Assistant Director of Agriculture at the Block Level",
+      "chunk_id": 14,
+      "source": "Agricultural Mechanisation Programme",
+      "target": "The Assistant Director of Agriculture at the Block Level",
+      "key": 0
+    },
+    {
+      "relation": "CONTACT_OFFICER",
+      "evidence": "The Joint Director of Agriculture at the District Level",
+      "chunk_id": 14,
+      "source": "Agricultural Mechanisation Programme",
+      "target": "The Joint Director of Agriculture at the District Level",
+      "key": 0
+    },
+    {
+      "relation": "EXCLUDES_DISTRICT",
+      "evidence": "All Districts (Except Chennai)",
+      "chunk_id": 15,
+      "source": "Agricultural Mechanisation Programme",
+      "target": "Chennai",
+      "key": 0
+    },
+    {
+      "relation": "OFFERS_SUBSIDY",
+      "evidence": "Subsidy assistance is provided to farmers for procuring Agricultural Machinery and implements",
+      "chunk_id": 15,
+      "source": "Agricultural Mechanisation Programme",
+      "target": "25% of the cost of machinery / implements or the ceiling limit prescribed by Government of India for each machinery / implement, whichever is less.",
+      "key": 0
+    },
+    {
+      "relation": "CONTACT_OFFICER",
+      "evidence": "Officer to be approached : Assistant Executive Engineer, AED in the Revenue Division.",
+      "chunk_id": 15,
+      "source": "Agricultural Mechanisation Programme",
+      "target": "Assistant Executive Engineer, AED",
+      "key": 0
+    },
+    {
+      "relation": "CONTACT_OFFICER",
+      "evidence": "Officer to be approached : Executive Engineer, AED in the District.",
+      "chunk_id": 15,
+      "source": "Agricultural Mechanisation Programme",
+      "target": "Executive Engineer, AED",
+      "key": 0
+    },
+    {
+      "relation": "CONTACT_OFFICER",
+      "evidence": "Officer to be approached : Superintending Engineer, AED in the Region.",
+      "chunk_id": 15,
+      "source": "Agricultural Mechanisation Programme",
+      "target": "Superintending Engineer, AED",
+      "key": 0
+    },
+    {
+      "relation": "CONTACT_OFFICER",
+      "evidence": "Officer to be approached : Chief Engineer.",
+      "chunk_id": 15,
+      "source": "Agricultural Mechanisation Programme",
+      "target": "Chief Engineer",
+      "key": 0
+    },
+    {
+      "relation": "APPLICABLE_IN",
+      "evidence": "Area of operation : All Districts",
+      "chunk_id": 16,
+      "source": "Land Development Scheme Area of operation",
+      "target": "All Districts",
+      "key": 0
+    },
+    {
+      "relation": "OFFERS_SUBSIDY",
+      "evidence": "Benefits offered (Subsidy) : Agricultural Engineering Department hires out machinery to (Subsidy) farmers as per Government approved hire charges",
+      "chunk_id": 16,
+      "source": "Land Development Scheme Area of operation",
+      "target": "Agricultural Engineering Department hires out machinery to farmers as per Government approved hire charges",
+      "key": 0
+    },
+    {
+      "relation": "REQUIRES_ELIGIBILITY",
+      "evidence": "Eligibility : Farmers of all categories",
+      "chunk_id": 16,
+      "source": "Land Development Scheme Area of operation",
+      "target": "Farmers of all categories",
+      "key": 0
+    },
+    {
+      "relation": "CONTACT_OFFICER",
+      "evidence": "Officer to be approached: Chief Engineer, Agricultural Engineering Department, Nandanam, Chennai-35",
+      "chunk_id": 17,
+      "source": "Chief Engineer, Agricultural Engineering Department, Nandanam, Chennai-35",
+      "target": "National Agriculture Development Programme (NADP)",
+      "key": 0
+    },
+    {
+      "relation": "REQUIRES_ELIGIBILITY",
+      "evidence": "Eligibility: Farmers of all categories",
+      "chunk_id": 17,
+      "source": "Farmers of all categories",
+      "target": "National Agriculture Development Programme (NADP)",
+      "key": 0
+    },
+    {
+      "relation": "CONTACT_OFFICER",
+      "evidence": "Officer to be approached: Assistant Executive Engineer",
+      "chunk_id": 17,
+      "source": "Assistant Executive Engineer",
+      "target": "National Agriculture Development Programme (NADP)",
+      "key": 0
+    },
+    {
+      "relation": "CONTACT_OFFICER",
+      "evidence": "Assistant Executive Engineer , AED in the Revenue Division",
+      "chunk_id": 23,
+      "source": "Assistant Executive Engineer",
+      "target": "SRI Promotion Scheme",
+      "key": 0
+    },
+    {
+      "relation": "CONTACT_OFFICER",
+      "evidence": "Officer to be approached: Executive Engineer",
+      "chunk_id": 17,
+      "source": "Executive Engineer",
+      "target": "National Agriculture Development Programme (NADP)",
+      "key": 0
+    },
+    {
+      "relation": "CONTACT_OFFICER",
+      "evidence": "Executive Engineer, AED in the District",
+      "chunk_id": 23,
+      "source": "Executive Engineer",
+      "target": "SRI Promotion Scheme",
+      "key": 0
+    },
+    {
+      "relation": "CONTACT_OFFICER",
+      "evidence": "Officer to be approached: Superintending Engineer",
+      "chunk_id": 17,
+      "source": "Superintending Engineer",
+      "target": "National Agriculture Development Programme (NADP)",
+      "key": 0
+    },
+    {
+      "relation": "CONTACT_OFFICER",
+      "evidence": "Superintending Engineer, AED in the Region",
+      "chunk_id": 23,
+      "source": "Superintending Engineer",
+      "target": "SRI Promotion Scheme",
+      "key": 0
+    },
+    {
+      "relation": "OFFERS_SUBSIDY",
+      "evidence": "Hire Charges (Rs. per hour- With Diesel): 265",
+      "chunk_id": 17,
+      "source": "Tractor",
+      "target": "National Agriculture Development Programme (NADP)",
+      "key": 0
+    },
+    {
+      "relation": "OFFERS_SUBSIDY",
+      "evidence": "Hire Charges (Rs. per hour- With Diesel): 670",
+      "chunk_id": 17,
+      "source": "Bulldozer",
+      "target": "National Agriculture Development Programme (NADP)",
+      "key": 0
+    },
+    {
+      "relation": "OFFERS_SUBSIDY",
+      "evidence": "Hire Charges (Rs. per hour- With Diesel): 780",
+      "chunk_id": 17,
+      "source": "Tractor mounted Combine Harvester",
+      "target": "National Agriculture Development Programme (NADP)",
+      "key": 0
+    },
+    {
+      "relation": "OFFERS_SUBSIDY",
+      "evidence": "Hire Charges (Rs. per hour- With Diesel): 1130",
+      "chunk_id": 17,
+      "source": "Class crop Tiger Combine Harvesters rubber track type",
+      "target": "National Agriculture Development Programme (NADP)",
+      "key": 0
+    },
+    {
+      "relation": "APPLICABLE_IN",
+      "evidence": "Project Area : All Districts (except Chennai)",
+      "chunk_id": 18,
+      "source": "National Agriculture Development Programme (NADP)",
+      "target": "All Districts (except Chennai)",
+      "key": 0
+    },
+    {
+      "relation": "HAS_COMPONENT",
+      "evidence": "Component : Agricultural Mechanisation",
+      "chunk_id": 18,
+      "source": "National Agriculture Development Programme (NADP)",
+      "target": "Agricultural Mechanisation",
+      "key": 0
+    },
+    {
+      "relation": "HAS_COMPONENT",
+      "evidence": "Component : Dry Land Development",
+      "chunk_id": 18,
+      "source": "National Agriculture Development Programme (NADP)",
+      "target": "Dry Land Development",
+      "key": 0
+    },
+    {
+      "relation": "HAS_COMPONENT",
+      "evidence": "Component : Establishment of land resources inventory and GIS data base",
+      "chunk_id": 18,
+      "source": "National Agriculture Development Programme (NADP)",
+      "target": "Establishment of land resources inventory and GIS data base",
+      "key": 0
+    },
+    {
+      "relation": "OFFERS_SUBSIDY",
+      "evidence": "50% subsidy assistance is provided to farmers for purchasing newly developed",
+      "chunk_id": 18,
+      "source": "National Agriculture Development Programme (NADP)",
+      "target": "50% subsidy assistance",
+      "key": 0
+    },
+    {
+      "relation": "EXCLUDES_DISTRICT",
+      "evidence": "All Districts (Except Chennai and Nilgiris)",
+      "chunk_id": 19,
+      "source": "Rain Water Harvesting and Runoff Management Programme",
+      "target": "Chennai",
+      "key": 0
+    },
+    {
+      "relation": "EXCLUDES_DISTRICT",
+      "evidence": "All Districts (Except Chennai and Nilgiris)",
+      "chunk_id": 19,
+      "source": "Rain Water Harvesting and Runoff Management Programme",
+      "target": "Nilgiris",
+      "key": 0
+    },
+    {
+      "relation": "APPLICABLE_IN",
+      "evidence": "Project Area: Kanchipuram",
+      "chunk_id": 19,
+      "source": "NABARD assisted Rain Water Harvesting Programme",
+      "target": "Kanchipuram",
+      "key": 0
+    },
+    {
+      "relation": "APPLICABLE_IN",
+      "evidence": "Project Area: Thiruvallur",
+      "chunk_id": 19,
+      "source": "NABARD assisted Rain Water Harvesting Programme",
+      "target": "Thiruvallur",
+      "key": 0
+    },
+    {
+      "relation": "APPLICABLE_IN",
+      "evidence": "Project Area: Villupuram",
+      "chunk_id": 19,
+      "source": "NABARD assisted Rain Water Harvesting Programme",
+      "target": "Villupuram",
+      "key": 0
+    },
+    {
+      "relation": "APPLICABLE_IN",
+      "evidence": "Project Area: Cuddalore",
+      "chunk_id": 19,
+      "source": "NABARD assisted Rain Water Harvesting Programme",
+      "target": "Cuddalore",
+      "key": 0
+    },
+    {
+      "relation": "APPLICABLE_IN",
+      "evidence": "Project Area: Vellore",
+      "chunk_id": 19,
+      "source": "NABARD assisted Rain Water Harvesting Programme",
+      "target": "Vellore",
+      "key": 0
+    },
+    {
+      "relation": "APPLICABLE_IN",
+      "evidence": "Project Area: Salem",
+      "chunk_id": 19,
+      "source": "NABARD assisted Rain Water Harvesting Programme",
+      "target": "Salem",
+      "key": 0
+    },
+    {
+      "relation": "APPLICABLE_IN",
+      "evidence": "Project Area: Erode",
+      "chunk_id": 19,
+      "source": "NABARD assisted Rain Water Harvesting Programme",
+      "target": "Erode",
+      "key": 0
+    },
+    {
+      "relation": "APPLICABLE_IN",
+      "evidence": "Project Area: Namakkal",
+      "chunk_id": 19,
+      "source": "NABARD assisted Rain Water Harvesting Programme",
+      "target": "Namakkal",
+      "key": 0
+    },
+    {
+      "relation": "APPLICABLE_IN",
+      "evidence": "Project Area: Trichy",
+      "chunk_id": 19,
+      "source": "NABARD assisted Rain Water Harvesting Programme",
+      "target": "Trichy",
+      "key": 0
+    },
+    {
+      "relation": "APPLICABLE_IN",
+      "evidence": "Project Area: Perambalur",
+      "chunk_id": 19,
+      "source": "NABARD assisted Rain Water Harvesting Programme",
+      "target": "Perambalur",
+      "key": 0
+    },
+    {
+      "relation": "APPLICABLE_IN",
+      "evidence": "Project Area: Karur",
+      "chunk_id": 19,
+      "source": "NABARD assisted Rain Water Harvesting Programme",
+      "target": "Karur",
+      "key": 0
+    },
+    {
+      "relation": "APPLICABLE_IN",
+      "evidence": "Project Area: Dindigul",
+      "chunk_id": 19,
+      "source": "NABARD assisted Rain Water Harvesting Programme",
+      "target": "Dindigul",
+      "key": 0
+    },
+    {
+      "relation": "APPLICABLE_IN",
+      "evidence": "Project Area: Theni",
+      "chunk_id": 19,
+      "source": "NABARD assisted Rain Water Harvesting Programme",
+      "target": "Theni",
+      "key": 0
+    },
+    {
+      "relation": "APPLICABLE_IN",
+      "evidence": "Project Area: Virudhunagar",
+      "chunk_id": 19,
+      "source": "NABARD assisted Rain Water Harvesting Programme",
+      "target": "Virudhunagar",
+      "key": 0
+    },
+    {
+      "relation": "APPLICABLE_IN",
+      "evidence": "Project Area: Ramnad",
+      "chunk_id": 19,
+      "source": "NABARD assisted Rain Water Harvesting Programme",
+      "target": "Ramnad",
+      "key": 0
+    },
+    {
+      "relation": "APPLICABLE_IN",
+      "evidence": "Project Area: Sivaganga",
+      "chunk_id": 19,
+      "source": "NABARD assisted Rain Water Harvesting Programme",
+      "target": "Sivaganga",
+      "key": 0
+    },
+    {
+      "relation": "APPLICABLE_IN",
+      "evidence": "Project Area: Thoothukudi",
+      "chunk_id": 19,
+      "source": "NABARD assisted Rain Water Harvesting Programme",
+      "target": "Thoothukudi",
+      "key": 0
+    },
+    {
+      "relation": "OFFERS_SUBSIDY",
+      "evidence": "50% subsidy assistance is provided to farmers for purchasing newly developed agricultural implements such as mini combine harvester",
+      "chunk_id": 19,
+      "source": "mini combine harvester",
+      "target": "50% subsidy assistance",
+      "key": 0
+    },
+    {
+      "relation": "OFFERS_SUBSIDY",
+      "evidence": "50% subsidy assistance is provided to farmers for purchasing newly developed agricultural implements such as multi crop thrasher",
+      "chunk_id": 19,
+      "source": "multi crop thrasher",
+      "target": "50% subsidy assistance",
+      "key": 0
+    },
+    {
+      "relation": "OFFERS_SUBSIDY",
+      "evidence": "50% subsidy assistance is provided to farmers for purchasing newly developed agricultural implements such as paddy transplanter",
+      "chunk_id": 19,
+      "source": "paddy transplanter",
+      "target": "50% subsidy assistance",
+      "key": 0
+    },
+    {
+      "relation": "OFFERS_SUBSIDY",
+      "evidence": "25% subsidy assistance is provided to farmers for purchasing conventional machinery / implements such as power tiller",
+      "chunk_id": 19,
+      "source": "power tiller",
+      "target": "25% subsidy assistance",
+      "key": 0
+    },
+    {
+      "relation": "OFFERS_SUBSIDY",
+      "evidence": "25% subsidy assistance is provided to farmers for purchasing conventional machinery / implements such as rotavator",
+      "chunk_id": 19,
+      "source": "rotavator",
+      "target": "25% subsidy assistance",
+      "key": 0
+    },
+    {
+      "relation": "OFFERS_SUBSIDY",
+      "evidence": "25% subsidy assistance is provided to farmers for purchasing conventional machinery / implements such as cultivator",
+      "chunk_id": 19,
+      "source": "cultivator",
+      "target": "25% subsidy assistance",
+      "key": 0
+    },
+    {
+      "relation": "OFFERS_SUBSIDY",
+      "evidence": "25% subsidy assistance is provided to farmers for purchasing conventional machinery / implements such as offset disc harrow",
+      "chunk_id": 19,
+      "source": "offset disc harrow",
+      "target": "25% subsidy assistance",
+      "key": 0
+    },
+    {
+      "relation": "OFFERS_SUBSIDY",
+      "evidence": "25% subsidy assistance is provided to farmers for purchasing conventional machinery / implements such as disc plough",
+      "chunk_id": 19,
+      "source": "disc plough",
+      "target": "25% subsidy assistance",
+      "key": 0
+    },
+    {
+      "relation": "APPLICABLE_IN",
+      "evidence": "Project Area: Kanchipuram",
+      "chunk_id": 20,
+      "source": "Programme",
+      "target": "Kanchipuram",
+      "key": 0
+    },
+    {
+      "relation": "APPLICABLE_IN",
+      "evidence": "Project Area: Thiruvallur",
+      "chunk_id": 20,
+      "source": "Programme",
+      "target": "Thiruvallur",
+      "key": 0
+    },
+    {
+      "relation": "APPLICABLE_IN",
+      "evidence": "Project Area: Villupuram",
+      "chunk_id": 20,
+      "source": "Programme",
+      "target": "Villupuram",
+      "key": 0
+    },
+    {
+      "relation": "APPLICABLE_IN",
+      "evidence": "Project Area: Cuddalore",
+      "chunk_id": 20,
+      "source": "Programme",
+      "target": "Cuddalore",
+      "key": 0
+    },
+    {
+      "relation": "APPLICABLE_IN",
+      "evidence": "Project Area: Vellore",
+      "chunk_id": 20,
+      "source": "Programme",
+      "target": "Vellore",
+      "key": 0
+    },
+    {
+      "relation": "APPLICABLE_IN",
+      "evidence": "Project Area: Salem",
+      "chunk_id": 20,
+      "source": "Programme",
+      "target": "Salem",
+      "key": 0
+    },
+    {
+      "relation": "APPLICABLE_IN",
+      "evidence": "Project Area: Erode",
+      "chunk_id": 20,
+      "source": "Programme",
+      "target": "Erode",
+      "key": 0
+    },
+    {
+      "relation": "APPLICABLE_IN",
+      "evidence": "Project Area: Namakkal",
+      "chunk_id": 20,
+      "source": "Programme",
+      "target": "Namakkal",
+      "key": 0
+    },
+    {
+      "relation": "APPLICABLE_IN",
+      "evidence": "Project Area: Trichy",
+      "chunk_id": 20,
+      "source": "Programme",
+      "target": "Trichy",
+      "key": 0
+    },
+    {
+      "relation": "APPLICABLE_IN",
+      "evidence": "Project Area: Perambalur",
+      "chunk_id": 20,
+      "source": "Programme",
+      "target": "Perambalur",
+      "key": 0
+    },
+    {
+      "relation": "APPLICABLE_IN",
+      "evidence": "Project Area: Karur",
+      "chunk_id": 20,
+      "source": "Programme",
+      "target": "Karur",
+      "key": 0
+    },
+    {
+      "relation": "APPLICABLE_IN",
+      "evidence": "Project Area: Dindigul",
+      "chunk_id": 20,
+      "source": "Programme",
+      "target": "Dindigul",
+      "key": 0
+    },
+    {
+      "relation": "APPLICABLE_IN",
+      "evidence": "Project Area: Theni",
+      "chunk_id": 20,
+      "source": "Programme",
+      "target": "Theni",
+      "key": 0
+    },
+    {
+      "relation": "APPLICABLE_IN",
+      "evidence": "Project Area: Virudhunagar",
+      "chunk_id": 20,
+      "source": "Programme",
+      "target": "Virudhunagar",
+      "key": 0
+    },
+    {
+      "relation": "APPLICABLE_IN",
+      "evidence": "Project Area: Ramnad",
+      "chunk_id": 20,
+      "source": "Programme",
+      "target": "Ramnad",
+      "key": 0
+    },
+    {
+      "relation": "APPLICABLE_IN",
+      "evidence": "Project Area: Sivaganga",
+      "chunk_id": 20,
+      "source": "Programme",
+      "target": "Sivaganga",
+      "key": 0
+    },
+    {
+      "relation": "APPLICABLE_IN",
+      "evidence": "Project Area: Thoothukudi",
+      "chunk_id": 20,
+      "source": "Programme",
+      "target": "Thoothukudi",
+      "key": 0
+    },
+    {
+      "relation": "APPLICABLE_IN",
+      "evidence": "Project Area: Coimbatore",
+      "chunk_id": 20,
+      "source": "Programme",
+      "target": "Coimbatore",
+      "key": 0
+    },
+    {
+      "relation": "APPLICABLE_IN",
+      "evidence": "Project Area: Nilgiris",
+      "chunk_id": 20,
+      "source": "Programme",
+      "target": "Nilgiris",
+      "key": 0
+    },
+    {
+      "relation": "HAS_COMPONENT",
+      "evidence": "Details of Works : Percolation ponds",
+      "chunk_id": 20,
+      "source": "Programme",
+      "target": "Percolation ponds",
+      "key": 0
+    },
+    {
+      "relation": "HAS_COMPONENT",
+      "evidence": "Details of Works : Major check dams",
+      "chunk_id": 20,
+      "source": "Programme",
+      "target": "Major check dams",
+      "key": 0
+    },
+    {
+      "relation": "HAS_COMPONENT",
+      "evidence": "Details of Works : Medium check dams",
+      "chunk_id": 20,
+      "source": "Programme",
+      "target": "Medium check dams",
+      "key": 0
+    },
+    {
+      "relation": "HAS_COMPONENT",
+      "evidence": "Details of Works : Minor check dams",
+      "chunk_id": 20,
+      "source": "Programme",
+      "target": "Minor check dams",
+      "key": 0
+    },
+    {
+      "relation": "HAS_COMPONENT",
+      "evidence": "Details of Works : Farm Ponds",
+      "chunk_id": 20,
+      "source": "Programme",
+      "target": "Farm Ponds",
+      "key": 0
+    },
+    {
+      "relation": "HAS_COMPONENT",
+      "evidence": "Details of Works : Rejuvenation of unused wells",
+      "chunk_id": 20,
+      "source": "Programme",
+      "target": "Rejuvenation of unused wells",
+      "key": 0
+    },
+    {
+      "relation": "HAS_COMPONENT",
+      "evidence": "Details of Works : Village tanks / Ooranies.",
+      "chunk_id": 20,
+      "source": "Programme",
+      "target": "Village tanks / Ooranies",
+      "key": 0
+    },
+    {
+      "relation": "OFFERS_SUBSIDY",
+      "evidence": "100% grant is provided on cost of works taken up in community lands.",
+      "chunk_id": 20,
+      "source": "Programme",
+      "target": "100% grant",
+      "key": 0
+    },
+    {
+      "relation": "OFFERS_SUBSIDY",
+      "evidence": "the beneficiaries are required to contribute 10% of the cost of works",
+      "chunk_id": 20,
+      "source": "Programme",
+      "target": "10% contribution",
+      "key": 0
+    },
+    {
+      "relation": "OFFERS_SUBSIDY",
+      "evidence": "it is 5% in case of SC/ST",
+      "chunk_id": 20,
+      "source": "Programme",
+      "target": "5% contribution",
+      "key": 0
+    },
+    {
+      "relation": "OFFERS_SUBSIDY",
+      "evidence": "90% subsidy is provided on cost of works in patta lands",
+      "chunk_id": 20,
+      "source": "Programme",
+      "target": "90% subsidy",
+      "key": 0
+    },
+    {
+      "relation": "OFFERS_SUBSIDY",
+      "evidence": "the remaining 10% is collected as beneficiary share.",
+      "chunk_id": 20,
+      "source": "Programme",
+      "target": "10% beneficiary share",
+      "key": 0
+    },
+    {
+      "relation": "CONTACT_OFFICER",
+      "evidence": "Officer to be approached : Assistant Executive Engineer, AED in the Revenue Division.",
+      "chunk_id": 20,
+      "source": "Programme",
+      "target": "Assistant Executive Engineer",
+      "key": 0
+    },
+    {
+      "relation": "CONTACT_OFFICER",
+      "evidence": "Officer to be approached : Executive Engineer.",
+      "chunk_id": 20,
+      "source": "Programme",
+      "target": "Executive Engineer",
+      "key": 0
+    },
+    {
+      "relation": "OFFERS_SUBSIDY",
+      "evidence": "Subsidy of Rs.3500 or 50% of the cost of the pump set Whichever",
+      "chunk_id": 21,
+      "source": "Replacement of old Pumpsets with new Pumpsets",
+      "target": "Pump sets below 5 HP",
+      "key": 0
+    },
+    {
+      "relation": "REQUIRES_ELIGIBILITY",
+      "evidence": "For SC/ST Farmers",
+      "chunk_id": 21,
+      "source": "Replacement of old Pumpsets with new Pumpsets",
+      "target": "SC/ST Farmers",
+      "key": 0
+    },
+    {
+      "relation": "REQUIRES_ELIGIBILITY",
+      "evidence": "For Other Farmers",
+      "chunk_id": 21,
+      "source": "Replacement of old Pumpsets with new Pumpsets",
+      "target": "Other Farmers",
+      "key": 0
+    },
+    {
+      "relation": "EXCLUDES_DISTRICT",
+      "evidence": "All Districts (except Chennai.)",
+      "chunk_id": 21,
+      "source": "Replacement of old Pumpsets with new Pumpsets",
+      "target": "Chennai",
+      "key": 0
+    },
+    {
+      "relation": "CONTACT_OFFICER",
+      "evidence": "Officer to be approached : Assistant Executive Engineer, AED in the Revenue Division.",
+      "chunk_id": 21,
+      "source": "Replacement of old Pumpsets with new Pumpsets",
+      "target": "Assistant Executive Engineer, AED in the Revenue Division",
+      "key": 0
+    },
+    {
+      "relation": "CONTACT_OFFICER",
+      "evidence": "Officer to be approached : Executive Engineer , AED in the District.",
+      "chunk_id": 21,
+      "source": "Replacement of old Pumpsets with new Pumpsets",
+      "target": "Executive Engineer , AED in the District",
+      "key": 0
+    },
+    {
+      "relation": "CONTACT_OFFICER",
+      "evidence": "Officer to be approached : Superintending Engineer , AED in the Region.",
+      "chunk_id": 21,
+      "source": "Replacement of old Pumpsets with new Pumpsets",
+      "target": "Superintending Engineer , AED in the Region",
+      "key": 0
+    },
+    {
+      "relation": "CONTACT_OFFICER",
+      "evidence": "Officer to be approached : Chief Engineer, Agricultural Engineering Department, Nandanam, Chennai-35.",
+      "chunk_id": 21,
+      "source": "Replacement of old Pumpsets with new Pumpsets",
+      "target": "Chief Engineer, Agricultural Engineering Department, Nandanam, Chennai-35",
+      "key": 0
+    },
+    {
+      "relation": "CONTACT_OFFICER",
+      "evidence": "Phone 2435 2686 , 2435 2622.",
+      "chunk_id": 21,
+      "source": "Replacement of old Pumpsets with new Pumpsets",
+      "target": "Phone 2435 2686 , 2435 2622",
+      "key": 0
+    },
+    {
+      "relation": "OFFERS_SUBSIDY",
+      "evidence": "Subsidy of Rs.3500 or 50% of the cost of the pump set Whichever is less",
+      "chunk_id": 22,
+      "source": "Pump sets below 5 HP",
+      "target": "SC/ST Farmers",
+      "key": 0
+    },
+    {
+      "relation": "OFFERS_SUBSIDY",
+      "evidence": "Subsidy of Rs.2500 or 25% of the cost of the pump set. Whichever is less.",
+      "chunk_id": 22,
+      "source": "Pump sets below 5 HP",
+      "target": "Other Farmers",
+      "key": 0
+    },
+    {
+      "relation": "OFFERS_SUBSIDY",
+      "evidence": "Subsidy of Rs.6000 or 50% of the cost of the pump set Whichever is less",
+      "chunk_id": 22,
+      "source": "Pump sets of 5 HP & above",
+      "target": "SC/ST Farmers",
+      "key": 0
+    },
+    {
+      "relation": "OFFERS_SUBSIDY",
+      "evidence": "Subsidy of Rs.5000 or 25% of the cost of the pump set. Whichever is less.",
+      "chunk_id": 22,
+      "source": "Pump sets of 5 HP & above",
+      "target": "Other Farmers",
+      "key": 0
+    },
+    {
+      "relation": "OFFERS_SUBSIDY",
+      "evidence": "Subsidy of Rs.1500 or 50% of the cost of panel Whichever is less.",
+      "chunk_id": 22,
+      "source": "Cost of renewal of panel and other electrical accessories",
+      "target": "SC/ST Farmers",
+      "key": 0
+    },
+    {
+      "relation": "EXCLUDES_DISTRICT",
+      "evidence": "in all the districts of Tamil Nadu (except Chennai)",
+      "chunk_id": 22,
+      "source": "Tamil Nadu",
+      "target": "Chennai",
+      "key": 0
+    },
+    {
+      "relation": "REQUIRES_ELIGIBILITY",
+      "evidence": "The farmers having agricultural wells with old, inefficient Electrical pump sets in all the districts of Tamil Nadu (except Chennai)",
+      "chunk_id": 22,
+      "source": "Tamil Nadu",
+      "target": "farmers having agricultural wells with old, inefficient Electrical pump sets",
+      "key": 0
+    },
+    {
+      "relation": "CONTACT_OFFICER",
+      "evidence": "Officer to be approached : Assistant Executive Engineer , AED in the Revenue Division.",
+      "chunk_id": 22,
+      "source": "Tamil Nadu",
+      "target": "Assistant Executive Engineer",
+      "key": 0
+    },
+    {
+      "relation": "CONTACT_OFFICER",
+      "evidence": "Officer to be approached : Executive Engineer, AED in the District.",
+      "chunk_id": 22,
+      "source": "Tamil Nadu",
+      "target": "Executive Engineer",
+      "key": 0
+    },
+    {
+      "relation": "CONTACT_OFFICER",
+      "evidence": "Officer to be approached : Superintending Engineer, AED in the Region.",
+      "chunk_id": 22,
+      "source": "Tamil Nadu",
+      "target": "Superintending Engineer",
+      "key": 0
+    },
+    {
+      "relation": "CONTACT_OFFICER",
+      "evidence": "Officer to be approached : Chief Engineer, Agricultural.",
+      "chunk_id": 22,
+      "source": "Tamil Nadu",
+      "target": "Chief Engineer",
+      "key": 0
+    },
+    {
+      "relation": "HAS_COMPONENT",
+      "evidence": "Supply of seeds and other key inputs @ Rs.800/- per ha",
+      "chunk_id": 23,
+      "source": "SRI Promotion Scheme",
+      "target": "Seeds and other key inputs",
+      "key": 0
+    },
+    {
+      "relation": "HAS_COMPONENT",
+      "evidence": "Supply of Conoweeder and Marker @ Rs.2200/- per ha",
+      "chunk_id": 23,
+      "source": "SRI Promotion Scheme",
+      "target": "Conoweeder and Marker",
+      "key": 0
+    },
+    {
+      "relation": "REQUIRES_ELIGIBILITY",
+      "evidence": "Farmers of all districts adopting SRI except Chennai, The Nilgiris and Kanyakumari",
+      "chunk_id": 23,
+      "source": "SRI Promotion Scheme",
+      "target": "Farmers of all districts adopting SRI except Chennai, The Nilgiris and Kanyakumari",
+      "key": 0
+    },
+    {
+      "relation": "HAS_COMPONENT",
+      "evidence": "Distribution of Conoweeder and Marker to 3000 Women Self Help Groups",
+      "chunk_id": 23,
+      "source": "SRI Promotion Scheme",
+      "target": "Women Self Help Groups",
+      "key": 0
+    },
+    {
+      "relation": "OFFERS_SUBSIDY",
+      "evidence": "Supply of 5 Conoweeders and one Marker @ Rs.7400/- per women group at free of cost for custom hiring",
+      "chunk_id": 23,
+      "source": "Women Self Help Groups",
+      "target": "Conoweeder and Marker",
+      "key": 0
+    },
+    {
+      "relation": "REQUIRES_ELIGIBILITY",
+      "evidence": "3000 TANWABE / SHG Women Groups of all districts except Chennai and The Nilgiris",
+      "chunk_id": 23,
+      "source": "Women Self Help Groups",
+      "target": "3000 TANWABE / SHG Women Groups of all districts except Chennai and The Nilgiris",
+      "key": 0
+    },
+    {
+      "relation": "CONTACT_OFFICER",
+      "evidence": "Chief Engineer, Agricultural Engineering Department, Nandanam, Chennai-35.",
+      "chunk_id": 23,
+      "source": "Chief Engineer, Agricultural Engineering Department",
+      "target": "SRI Promotion Scheme",
+      "key": 0
+    },
+    {
+      "relation": "OFFERS_SUBSIDY",
+      "evidence": "Outlay of the scheme is Rs.100.00 lakhs.",
+      "chunk_id": 24,
+      "source": "Crop Insurance Scheme",
+      "target": "Rs.100.00 lakhs",
+      "key": 0
+    },
+    {
+      "relation": "REQUIRES_ELIGIBILITY",
+      "evidence": "Farmers in the State face production risks on various counts.",
+      "chunk_id": 24,
+      "source": "Crop Insurance Scheme",
+      "target": "Farmers",
+      "key": 0
+    },
+    {
+      "relation": "APPLICABLE_IN",
+      "evidence": "Crop Insurance Scheme: Kerala",
+      "chunk_id": 24,
+      "source": "Crop Insurance Scheme",
+      "target": "Kerala",
+      "key": 0
+    },
+    {
+      "relation": "CONTACT_OFFICER",
+      "evidence": "Ministry/Department: Agriculture Department",
+      "chunk_id": 24,
+      "source": "Crop Insurance Scheme",
+      "target": "Agriculture Department",
+      "key": 0
+    },
+    {
+      "relation": "CONTACT_OFFICER",
+      "evidence": "Sponsored by Both: Central & State Government",
+      "chunk_id": 26,
+      "source": "Agriculture Department",
+      "target": "Both: Central & State Government",
+      "key": 0
+    },
+    {
+      "relation": "OFFERS_SUBSIDY",
+      "evidence": "Outlay of the scheme is Rs.100.00 lakhs.",
+      "chunk_id": 25,
+      "source": "National Agricultural Insurance Scheme (NAIS)",
+      "target": "Rs.100.00 lakhs",
+      "key": 0
+    },
+    {
+      "relation": "REQUIRES_ELIGIBILITY",
+      "evidence": "Eligibility criteria: Any farmer.",
+      "chunk_id": 25,
+      "source": "National Agricultural Insurance Scheme (NAIS)",
+      "target": "Any farmer",
+      "key": 0
+    },
+    {
+      "relation": "REQUIRES_ELIGIBILITY",
+      "evidence": "Any farmer",
+      "chunk_id": 26,
+      "source": "National Agricultural Insurance Scheme (NAIS)",
+      "target": "Any farmer",
+      "key": 1
+    },
+    {
+      "relation": "CONTACT_OFFICER",
+      "evidence": "By contacting the Agriculture department.",
+      "chunk_id": 25,
+      "source": "National Agricultural Insurance Scheme (NAIS)",
+      "target": "Agriculture department",
+      "key": 0
+    },
+    {
+      "relation": "CONTACT_OFFICER",
+      "evidence": "By contacting... local self government institutions.",
+      "chunk_id": 25,
+      "source": "National Agricultural Insurance Scheme (NAIS)",
+      "target": "local self government institutions",
+      "key": 0
+    },
+    {
+      "relation": "OFFERS_SUBSIDY",
+      "evidence": "total allocation of the NAIS for 2009-10 is Rs. 200 lakhs",
+      "chunk_id": 26,
+      "source": "National Agricultural Insurance Scheme (NAIS)",
+      "target": "Rs. 200 lakhs",
+      "key": 0
+    },
+    {
+      "relation": "HAS_COMPONENT",
+      "evidence": "initiated a pilot project on coconut crop insurance in Kerala",
+      "chunk_id": 26,
+      "source": "National Agricultural Insurance Scheme (NAIS)",
+      "target": "Coconut Crop Insurance Scheme",
+      "key": 0
+    },
+    {
+      "relation": "APPLICABLE_IN",
+      "evidence": "pilot project on coconut crop insurance in Kerala",
+      "chunk_id": 26,
+      "source": "National Agricultural Insurance Scheme (NAIS)",
+      "target": "Kerala",
+      "key": 0
+    },
+    {
+      "relation": "OFFERS_SUBSIDY",
+      "evidence": "provide insurance coverage and financial support to the farmers",
+      "chunk_id": 35,
+      "source": "National Agricultural Insurance Scheme (NAIS)",
+      "target": "insurance coverage and financial support",
+      "key": 0
+    },
+    {
+      "relation": "REQUIRES_ELIGIBILITY",
+      "evidence": "The scheme can be availed by contacting the Department of Agriculture and Cooperation",
+      "chunk_id": 35,
+      "source": "National Agricultural Insurance Scheme (NAIS)",
+      "target": "farmers",
+      "key": 0
+    },
+    {
+      "relation": "REQUIRES_ELIGIBILITY",
+      "evidence": "Scheme is available to all farmers loanee and non-loanee both",
+      "chunk_id": 45,
+      "source": "National Agricultural Insurance Scheme (NAIS)",
+      "target": "Farmers",
+      "key": 0
+    },
+    {
+      "relation": "OFFERS_SUBSIDY",
+      "evidence": "Provides subsidy of 50 percent in premium of small and marginal farmers.",
+      "chunk_id": 46,
+      "source": "National Agricultural Insurance Scheme (NAIS)",
+      "target": "50 percent in premium",
+      "key": 0
+    },
+    {
+      "relation": "REQUIRES_ELIGIBILITY",
+      "evidence": "Scheme is available to all farmers loanee and non-loanee both irrespective of the size of their holding.",
+      "chunk_id": 46,
+      "source": "National Agricultural Insurance Scheme (NAIS)",
+      "target": "small and marginal farmers",
+      "key": 0
+    },
+    {
+      "relation": "CONTACT_OFFICER",
+      "evidence": "General Insurance Corporation of India (GIC) is the Implementing Agency.",
+      "chunk_id": 46,
+      "source": "National Agricultural Insurance Scheme (NAIS)",
+      "target": "General Insurance Corporation of India (GIC)",
+      "key": 0
+    },
+    {
+      "relation": "OFFERS_SUBSIDY",
+      "evidence": "spend Rs. 0.25 crores of the allocation of the scheme towards 25% share of premium",
+      "chunk_id": 26,
+      "source": "Coconut Crop Insurance Scheme",
+      "target": "Rs. 0.25 crores",
+      "key": 0
+    },
+    {
+      "relation": "HAS_COMPONENT",
+      "evidence": "total allocation of the NAIS for 2009-10 is Rs. 200 lakhs",
+      "chunk_id": 27,
+      "source": "Coconut Crop Insurance",
+      "target": "NAIS",
+      "key": 0
+    },
+    {
+      "relation": "OFFERS_SUBSIDY",
+      "evidence": "total allocation of the NAIS for 2009-10 is Rs. 200 lakhs",
+      "chunk_id": 27,
+      "source": "Coconut Crop Insurance",
+      "target": "Rs. 200 lakhs",
+      "key": 0
+    },
+    {
+      "relation": "REQUIRES_ELIGIBILITY",
+      "evidence": "Any farmer covered under this insurance programme",
+      "chunk_id": 27,
+      "source": "Coconut Crop Insurance",
+      "target": "Farmers",
+      "key": 0
+    },
+    {
+      "relation": "REQUIRES_ELIGIBILITY",
+      "evidence": "A Farmer dealing with the farming of paddy, banana, tapioca, ginger, turmeric and pineapple",
+      "chunk_id": 27,
+      "source": "Coconut Crop Insurance",
+      "target": "Paddy",
+      "key": 0
+    },
+    {
+      "relation": "REQUIRES_ELIGIBILITY",
+      "evidence": "A Farmer dealing with the farming of paddy, banana, tapioca, ginger, turmeric and pineapple",
+      "chunk_id": 27,
+      "source": "Coconut Crop Insurance",
+      "target": "Banana",
+      "key": 0
+    },
+    {
+      "relation": "REQUIRES_ELIGIBILITY",
+      "evidence": "A Farmer dealing with the farming of paddy, banana, tapioca, ginger, turmeric and pineapple",
+      "chunk_id": 27,
+      "source": "Coconut Crop Insurance",
+      "target": "Tapioca",
+      "key": 0
+    },
+    {
+      "relation": "REQUIRES_ELIGIBILITY",
+      "evidence": "A Farmer dealing with the farming of paddy, banana, tapioca, ginger, turmeric and pineapple",
+      "chunk_id": 27,
+      "source": "Coconut Crop Insurance",
+      "target": "Ginger",
+      "key": 0
+    },
+    {
+      "relation": "REQUIRES_ELIGIBILITY",
+      "evidence": "A Farmer dealing with the farming of paddy, banana, tapioca, ginger, turmeric and pineapple",
+      "chunk_id": 27,
+      "source": "Coconut Crop Insurance",
+      "target": "Turmeric",
+      "key": 0
+    },
+    {
+      "relation": "REQUIRES_ELIGIBILITY",
+      "evidence": "A Farmer dealing with the farming of paddy, banana, tapioca, ginger, turmeric and pineapple",
+      "chunk_id": 27,
+      "source": "Coconut Crop Insurance",
+      "target": "Pineapple",
+      "key": 0
+    },
+    {
+      "relation": "CONTACT_OFFICER",
+      "evidence": "By contacting the Agriculture department, local self government institutions",
+      "chunk_id": 27,
+      "source": "Coconut Crop Insurance",
+      "target": "Agriculture Department",
+      "key": 0
+    },
+    {
+      "relation": "OFFERS_SUBSIDY",
+      "evidence": "Funding Pattern: 100% by State Government",
+      "chunk_id": 28,
+      "source": "Schemes for Integrated Pest Management System",
+      "target": "100% by State Government",
+      "key": 0
+    },
+    {
+      "relation": "CONTACT_OFFICER",
+      "evidence": "Ministry/Department: Agriculture Department",
+      "chunk_id": 28,
+      "source": "Schemes for Integrated Pest Management System",
+      "target": "Agriculture Department",
+      "key": 0
+    },
+    {
+      "relation": "OFFERS_SUBSIDY",
+      "evidence": "The total outlay of the scheme is Rs. 50.00 lakh",
+      "chunk_id": 29,
+      "source": "Integrated Pest Management Scheme",
+      "target": "Rs. 50.00 lakh",
+      "key": 0
+    },
+    {
+      "relation": "REQUIRES_ELIGIBILITY",
+      "evidence": "Eligibility criteria: Any farmer.",
+      "chunk_id": 29,
+      "source": "Integrated Pest Management Scheme",
+      "target": "Any farmer",
+      "key": 0
+    },
+    {
+      "relation": "CONTACT_OFFICER",
+      "evidence": "By contacting the Department of Agriculture, and the concerned Panchayat.",
+      "chunk_id": 29,
+      "source": "Integrated Pest Management Scheme",
+      "target": "Department of Agriculture",
+      "key": 0
+    },
+    {
+      "relation": "OFFERS_SUBSIDY",
+      "evidence": "total outlay of the scheme is Rs.2300.00 lakhs",
+      "chunk_id": 30,
+      "source": "Sustainable Development of Rice Based Farming System",
+      "target": "Rs.2300.00 lakhs",
+      "key": 0
+    },
+    {
+      "relation": "HAS_COMPONENT",
+      "evidence": "implemented through Kudumbasree",
+      "chunk_id": 30,
+      "source": "Sustainable Development of Rice Based Farming System",
+      "target": "Kudumbasree",
+      "key": 0
+    },
+    {
+      "relation": "HAS_COMPONENT",
+      "evidence": "self help group of rural women",
+      "chunk_id": 30,
+      "source": "Sustainable Development of Rice Based Farming System",
+      "target": "self help group of rural women",
+      "key": 0
+    },
+    {
+      "relation": "HAS_COMPONENT",
+      "evidence": "local self governments in association with research institutions and financial institutions",
+      "chunk_id": 30,
+      "source": "Sustainable Development of Rice Based Farming System",
+      "target": "local self governments",
+      "key": 0
+    },
+    {
+      "relation": "HAS_COMPONENT",
+      "evidence": "association with research institutions",
+      "chunk_id": 30,
+      "source": "Sustainable Development of Rice Based Farming System",
+      "target": "research institutions",
+      "key": 0
+    },
+    {
+      "relation": "HAS_COMPONENT",
+      "evidence": "association with financial institutions",
+      "chunk_id": 30,
+      "source": "Sustainable Development of Rice Based Farming System",
+      "target": "financial institutions",
+      "key": 0
+    },
+    {
+      "relation": "HAS_COMPONENT",
+      "evidence": "constitute the nucleus of the programme.",
+      "chunk_id": 30,
+      "source": "Sustainable Development of Rice Based Farming System",
+      "target": "Group farming samithies/Padasekhara samithies",
+      "key": 0
+    },
+    {
+      "relation": "REQUIRES_ELIGIBILITY",
+      "evidence": "ultimate objective of the project is to increase average productivity of rice to around 3 tonnes per hectre.",
+      "chunk_id": 30,
+      "source": "Sustainable Development of Rice Based Farming System",
+      "target": "increase average productivity of rice to around 3 tonnes per hectre",
+      "key": 0
+    },
+    {
+      "relation": "OFFERS_SUBSIDY",
+      "evidence": "The total outlay of the scheme is Rs.2300.00 lakhs.",
+      "chunk_id": 31,
+      "source": "Rashtriya Krishi Vikas Yojana (RKVY)",
+      "target": "Rs.2300.00 lakhs",
+      "key": 0
+    },
+    {
+      "relation": "REQUIRES_ELIGIBILITY",
+      "evidence": "Eligibility criteria: Any farmer engaged in cultivation of rice.",
+      "chunk_id": 31,
+      "source": "Rashtriya Krishi Vikas Yojana (RKVY)",
+      "target": "Any farmer engaged in cultivation of rice",
+      "key": 0
+    },
+    {
+      "relation": "CONTACT_OFFICER",
+      "evidence": "Through Agriculture Department.",
+      "chunk_id": 31,
+      "source": "Rashtriya Krishi Vikas Yojana (RKVY)",
+      "target": "Agriculture Department",
+      "key": 0
+    },
+    {
+      "relation": "CONTACT_OFFICER",
+      "evidence": "Through Local Self Government Institutions.",
+      "chunk_id": 31,
+      "source": "Rashtriya Krishi Vikas Yojana (RKVY)",
+      "target": "Local Self Government Institutions",
+      "key": 0
+    },
+    {
+      "relation": "HAS_COMPONENT",
+      "evidence": "Schemes proposed for rice crop is given below: - 1. Seed production programmes",
+      "chunk_id": 34,
+      "source": "Rashtriya Krishi Vikas Yojana (RKVY)",
+      "target": "Seed production programmes",
+      "key": 0
+    },
+    {
+      "relation": "HAS_COMPONENT",
+      "evidence": "Schemes proposed for rice crop is given below: - 2. Land and other infrastructure development",
+      "chunk_id": 34,
+      "source": "Rashtriya Krishi Vikas Yojana (RKVY)",
+      "target": "Land and other infrastructure development",
+      "key": 0
+    },
+    {
+      "relation": "HAS_COMPONENT",
+      "evidence": "Schemes proposed for rice crop is given below: - 3. Assistance for purchase of HYV seed",
+      "chunk_id": 34,
+      "source": "Rashtriya Krishi Vikas Yojana (RKVY)",
+      "target": "Assistance for purchase of HYV seed",
+      "key": 0
+    },
+    {
+      "relation": "HAS_COMPONENT",
+      "evidence": "Schemes proposed for rice crop is given below: - 4. Assistance for soil ameliorants",
+      "chunk_id": 34,
+      "source": "Rashtriya Krishi Vikas Yojana (RKVY)",
+      "target": "Assistance for soil ameliorants",
+      "key": 0
+    },
+    {
+      "relation": "HAS_COMPONENT",
+      "evidence": "Schemes proposed for rice crop is given below: - 5. Plant protection in rice",
+      "chunk_id": 34,
+      "source": "Rashtriya Krishi Vikas Yojana (RKVY)",
+      "target": "Plant protection in rice",
+      "key": 0
+    },
+    {
+      "relation": "HAS_COMPONENT",
+      "evidence": "Schemes proposed for rice crop is given below: - 6. Promotion of INM in rice",
+      "chunk_id": 34,
+      "source": "Rashtriya Krishi Vikas Yojana (RKVY)",
+      "target": "Promotion of INM in rice",
+      "key": 0
+    },
+    {
+      "relation": "HAS_COMPONENT",
+      "evidence": "Schemes proposed for rice crop is given below: - 7. Assistance for seedicides.",
+      "chunk_id": 34,
+      "source": "Rashtriya Krishi Vikas Yojana (RKVY)",
+      "target": "Assistance for seedicides",
+      "key": 0
+    },
+    {
+      "relation": "APPLICABLE_IN",
+      "evidence": "Karnataka",
+      "chunk_id": 34,
+      "source": "Rashtriya Krishi Vikas Yojana (RKVY)",
+      "target": "Karnataka",
+      "key": 0
+    },
+    {
+      "relation": "OFFERS_SUBSIDY",
+      "evidence": "The fund has been provided to the State as 100% Grant.",
+      "chunk_id": 32,
+      "source": "Central Government",
+      "target": "100% Grant",
+      "key": 0
+    },
+    {
+      "relation": "HAS_COMPONENT",
+      "evidence": "implemented by the Government of Kerala, primarily aimed at evolving a strategy to rejuvenate the agriculture sector of the State.",
+      "chunk_id": 32,
+      "source": "Government of Kerala",
+      "target": "Agriculture Department",
+      "key": 0
+    },
+    {
+      "relation": "OFFERS_SUBSIDY",
+      "evidence": "The allocation for the scheme is Rs.6011.10 lakhs",
+      "chunk_id": 33,
+      "source": "State Agricultural Scheme",
+      "target": "Rs.6011.10 lakhs",
+      "key": 0
+    },
+    {
+      "relation": "REQUIRES_ELIGIBILITY",
+      "evidence": "Beneficiaries Individual",
+      "chunk_id": 33,
+      "source": "State Agricultural Scheme",
+      "target": "Individual",
+      "key": 0
+    },
+    {
+      "relation": "REQUIRES_ELIGIBILITY",
+      "evidence": "Beneficiaries Family",
+      "chunk_id": 33,
+      "source": "State Agricultural Scheme",
+      "target": "Family",
+      "key": 0
+    },
+    {
+      "relation": "REQUIRES_ELIGIBILITY",
+      "evidence": "Beneficiaries Community",
+      "chunk_id": 33,
+      "source": "State Agricultural Scheme",
+      "target": "Community",
+      "key": 0
+    },
+    {
+      "relation": "REQUIRES_ELIGIBILITY",
+      "evidence": "Beneficiaries Women",
+      "chunk_id": 33,
+      "source": "State Agricultural Scheme",
+      "target": "Women",
+      "key": 0
+    },
+    {
+      "relation": "HAS_COMPONENT",
+      "evidence": "Benefit Type Material",
+      "chunk_id": 33,
+      "source": "State Agricultural Scheme",
+      "target": "Material",
+      "key": 0
+    },
+    {
+      "relation": "HAS_COMPONENT",
+      "evidence": "Benefit Type Loan",
+      "chunk_id": 33,
+      "source": "State Agricultural Scheme",
+      "target": "Loan",
+      "key": 0
+    },
+    {
+      "relation": "HAS_COMPONENT",
+      "evidence": "Benefit Type Subsidy",
+      "chunk_id": 33,
+      "source": "State Agricultural Scheme",
+      "target": "Subsidy",
+      "key": 0
+    },
+    {
+      "relation": "CONTACT_OFFICER",
+      "evidence": "Through the Agriculture Department",
+      "chunk_id": 33,
+      "source": "State Agricultural Scheme",
+      "target": "Department of Agriculture",
+      "key": 0
+    },
+    {
+      "relation": "CONTACT_OFFICER",
+      "evidence": "Through the Agriculture Department and Local Self Governments",
+      "chunk_id": 33,
+      "source": "State Agricultural Scheme",
+      "target": "Local Self Governments",
+      "key": 0
+    },
+    {
+      "relation": "HAS_COMPONENT",
+      "evidence": "popularizing the use of newly released hybrid/high yielding varieties",
+      "chunk_id": 35,
+      "source": "Minikit Programme for Rice",
+      "target": "newly released hybrid/high yielding varieties",
+      "key": 0
+    },
+    {
+      "relation": "HAS_COMPONENT",
+      "evidence": "increase the productivity by popularizing the use of newly released hybrid/high yielding varieties",
+      "chunk_id": 36,
+      "source": "Minikit Programme for Rice",
+      "target": "newly released hybrid/high yielding varieties",
+      "key": 1
+    },
+    {
+      "relation": "OFFERS_SUBSIDY",
+      "evidence": "The benefits of the scheme reach the farmers through State Departments of Agriculture",
+      "chunk_id": 36,
+      "source": "Minikit Programme for Rice",
+      "target": "State Departments of Agriculture",
+      "key": 0
+    },
+    {
+      "relation": "HAS_COMPONENT",
+      "evidence": "various components including agriculture implements such as Plant Protection Equipments",
+      "chunk_id": 43,
+      "source": "Minikit Programme for Rice",
+      "target": "Plant Protection Equipments",
+      "key": 0
+    },
+    {
+      "relation": "HAS_COMPONENT",
+      "evidence": "Subsidy is also available on certified quality seeds",
+      "chunk_id": 43,
+      "source": "Minikit Programme for Rice",
+      "target": "certified quality seeds",
+      "key": 0
+    },
+    {
+      "relation": "HAS_COMPONENT",
+      "evidence": "Subsidy is also available on IPM demonstrations",
+      "chunk_id": 43,
+      "source": "Minikit Programme for Rice",
+      "target": "IPM demonstrations",
+      "key": 0
+    },
+    {
+      "relation": "OFFERS_SUBSIDY",
+      "evidence": "Subsidy per farmer or per activity should not exceed 25% of the cost",
+      "chunk_id": 43,
+      "source": "Minikit Programme for Rice",
+      "target": "25% of the cost",
+      "key": 0
+    },
+    {
+      "relation": "OFFERS_SUBSIDY",
+      "evidence": "or the present subsidy level approved under the schemes, whichever is lower",
+      "chunk_id": 43,
+      "source": "Minikit Programme for Rice",
+      "target": "present subsidy level approved under the schemes",
+      "key": 0
+    },
+    {
+      "relation": "REQUIRES_ELIGIBILITY",
+      "evidence": "All states are eligible to avail this",
+      "chunk_id": 43,
+      "source": "Minikit Programme for Rice",
+      "target": "All states",
+      "key": 0
+    },
+    {
+      "relation": "CONTACT_OFFICER",
+      "evidence": "Selection of beneficiaries to be done through recommendation of District Agriculture Officer.",
+      "chunk_id": 43,
+      "source": "Minikit Programme for Rice",
+      "target": "District Agriculture Officer",
+      "key": 0
+    },
+    {
+      "relation": "APPLICABLE_IN",
+      "evidence": "The programme is 100% funded by the Government of India.",
+      "chunk_id": 43,
+      "source": "Minikit Programme for Rice",
+      "target": "India",
+      "key": 0
+    },
+    {
+      "relation": "REQUIRES_ELIGIBILITY",
+      "evidence": "to popularize Integrated Pest Management (IPM) approach among farming community",
+      "chunk_id": 36,
+      "source": "Integrated Pest Management",
+      "target": "farming community",
+      "key": 0
+    },
+    {
+      "relation": "CONTACT_OFFICER",
+      "evidence": "Persons to be contacted The Plant Protection Adviser",
+      "chunk_id": 36,
+      "source": "Integrated Pest Management",
+      "target": "Plant Protection Adviser",
+      "key": 0
+    },
+    {
+      "relation": "HAS_COMPONENT",
+      "evidence": "creation of scientific storage capacity with allied facilities in rural areas",
+      "chunk_id": 37,
+      "source": "Gramin Bhandaran Yojna",
+      "target": "scientific storage capacity",
+      "key": 0
+    },
+    {
+      "relation": "HAS_COMPONENT",
+      "evidence": "promotion of grading, standardization and quality control of agricultural produce",
+      "chunk_id": 37,
+      "source": "Gramin Bhandaran Yojna",
+      "target": "grading, standardization and quality control",
+      "key": 0
+    },
+    {
+      "relation": "HAS_COMPONENT",
+      "evidence": "providing the facility of pledge financing and marketing credit",
+      "chunk_id": 37,
+      "source": "Gramin Bhandaran Yojna",
+      "target": "pledge financing and marketing credit",
+      "key": 0
+    },
+    {
+      "relation": "REQUIRES_ELIGIBILITY",
+      "evidence": "This scheme can be availed by a group of financial institutions/banks listed under the scheme",
+      "chunk_id": 37,
+      "source": "Gramin Bhandaran Yojna",
+      "target": "group of financial institutions/banks",
+      "key": 0
+    },
+    {
+      "relation": "CONTACT_OFFICER",
+      "evidence": "Protection, Quarantine & Storage, Govt. of the India, N.H. IV, Faridabd-121001 (Haryana)",
+      "chunk_id": 37,
+      "source": "Gramin Bhandaran Yojna",
+      "target": "Protection, Quarantine & Storage, Govt. of the India",
+      "key": 0
+    },
+    {
+      "relation": "OFFERS_SUBSIDY",
+      "evidence": "Loans up to Rs. 50,000-00 or 60% of the value of the agricultural produce",
+      "chunk_id": 38,
+      "source": "Pledge Loan Scheme",
+      "target": "Rs. 50,000-00",
+      "key": 0
+    },
+    {
+      "relation": "OFFERS_SUBSIDY",
+      "evidence": "Loans up to Rs. 50,000-00 or 60% of the value of the agricultural produce",
+      "chunk_id": 38,
+      "source": "Pledge Loan Scheme",
+      "target": "60% of the value of the agricultural produce",
+      "key": 0
+    },
+    {
+      "relation": "OFFERS_SUBSIDY",
+      "evidence": "Interest at the rate of 8% and 12.5% will be charged for the next two successive months",
+      "chunk_id": 38,
+      "source": "Pledge Loan Scheme",
+      "target": "8%",
+      "key": 0
+    },
+    {
+      "relation": "OFFERS_SUBSIDY",
+      "evidence": "Interest at the rate of 8% and 12.5% will be charged for the next two successive months",
+      "chunk_id": 38,
+      "source": "Pledge Loan Scheme",
+      "target": "12.5%",
+      "key": 0
+    },
+    {
+      "relation": "REQUIRES_ELIGIBILITY",
+      "evidence": "The scheme is for a short period of 90 days",
+      "chunk_id": 38,
+      "source": "Pledge Loan Scheme",
+      "target": "90 days",
+      "key": 0
+    },
+    {
+      "relation": "APPLICABLE_IN",
+      "evidence": "This scheme is in force since 1994-95 in 132 markets of the State.",
+      "chunk_id": 38,
+      "source": "Pledge Loan Scheme",
+      "target": "132 markets",
+      "key": 0
+    },
+    {
+      "relation": "HAS_COMPONENT",
+      "evidence": "The Task Force on Agricultural Credit has given the main emphasis on adequate and timely credit support to the farmers",
+      "chunk_id": 39,
+      "source": "National Agriculture Policy",
+      "target": "Task Force on Agricultural Credit",
+      "key": 0
+    },
+    {
+      "relation": "REQUIRES_ELIGIBILITY",
+      "evidence": "All categories of farmers.",
+      "chunk_id": 39,
+      "source": "CropLoan",
+      "target": "Farmers",
+      "key": 0
+    },
+    {
+      "relation": "OFFERS_SUBSIDY",
+      "evidence": "To meet cultivation expenses for various crops as short-term loan.",
+      "chunk_id": 39,
+      "source": "CropLoan",
+      "target": "Short term and medium term loans",
+      "key": 0
+    },
+    {
+      "relation": "REQUIRES_ELIGIBILITY",
+      "evidence": "All categories of farmers.",
+      "chunk_id": 40,
+      "source": "Produce Marketing Loan",
+      "target": "farmers",
+      "key": 0
+    },
+    {
+      "relation": "REQUIRES_ELIGIBILITY",
+      "evidence": "All agriculture clients having good track record for the last two years.",
+      "chunk_id": 40,
+      "source": "Kisan Credit Card Scheme (KCCS)",
+      "target": "farmers",
+      "key": 0
+    },
+    {
+      "relation": "OFFERS_SUBSIDY",
+      "evidence": "Minimum credit limit is Rs. 3000/-.",
+      "chunk_id": 40,
+      "source": "Kisan Credit Card Scheme (KCCS)",
+      "target": "Rs. 3000/-",
+      "key": 0
+    },
+    {
+      "relation": "OFFERS_SUBSIDY",
+      "evidence": "maximum amount of Rs. 50,000.",
+      "chunk_id": 40,
+      "source": "Kisan Credit Card Scheme (KCCS)",
+      "target": "Rs. 50,000",
+      "key": 0
+    },
+    {
+      "relation": "OFFERS_SUBSIDY",
+      "evidence": "maximum amount of Rs. 50,000",
+      "chunk_id": 41,
+      "source": "Kisan Credit Card",
+      "target": "Rs. 50,000",
+      "key": 0
+    },
+    {
+      "relation": "OFFERS_SUBSIDY",
+      "evidence": "maximum amount of Rs. 25,000",
+      "chunk_id": 41,
+      "source": "Kisan Credit Card",
+      "target": "Rs. 25,000",
+      "key": 0
+    },
+    {
+      "relation": "REQUIRES_ELIGIBILITY",
+      "evidence": "All categories of farmers (small/medium and agricultural labourers) are eligible",
+      "chunk_id": 41,
+      "source": "Agricultural Term Loan",
+      "target": "farmers",
+      "key": 0
+    },
+    {
+      "relation": "HAS_COMPONENT",
+      "evidence": "Activities covered under this scheme are land development, minor irrigation, farm mechanization, plantation and horticulture, dairying, poultry, sericulture, dry land / waste land development schemes etc.",
+      "chunk_id": 41,
+      "source": "Agricultural Term Loan",
+      "target": "land development, minor irrigation, farm mechanization, plantation and horticulture, dairying, poultry, sericulture, dry land / waste land development schemes",
+      "key": 0
+    },
+    {
+      "relation": "OFFERS_SUBSIDY",
+      "evidence": "This loan is offered in the form of direct finance to farmers",
+      "chunk_id": 41,
+      "source": "Agricultural Term Loan",
+      "target": "direct finance to farmers",
+      "key": 0
+    },
+    {
+      "relation": "HAS_COMPONENT",
+      "evidence": "major programme components covered under the ICDP-Rice",
+      "chunk_id": 42,
+      "source": "Integrated Cereal Development Programme (ICDP)-Rice",
+      "target": "Field Demonstration",
+      "key": 0
+    },
+    {
+      "relation": "HAS_COMPONENT",
+      "evidence": "major programme components covered under the ICDP-Rice",
+      "chunk_id": 42,
+      "source": "Integrated Cereal Development Programme (ICDP)-Rice",
+      "target": "Farmers Field School",
+      "key": 0
+    },
+    {
+      "relation": "HAS_COMPONENT",
+      "evidence": "major programme components covered under the ICDP-Rice",
+      "chunk_id": 42,
+      "source": "Integrated Cereal Development Programme (ICDP)-Rice",
+      "target": "IPM Demonstration",
+      "key": 0
+    },
+    {
+      "relation": "HAS_COMPONENT",
+      "evidence": "major programme components covered under the ICDP-Rice",
+      "chunk_id": 42,
+      "source": "Integrated Cereal Development Programme (ICDP)-Rice",
+      "target": "Seed Distribution",
+      "key": 0
+    },
+    {
+      "relation": "HAS_COMPONENT",
+      "evidence": "major programme components covered under the ICDP-Rice",
+      "chunk_id": 42,
+      "source": "Integrated Cereal Development Programme (ICDP)-Rice",
+      "target": "Farmers Training",
+      "key": 0
+    },
+    {
+      "relation": "HAS_COMPONENT",
+      "evidence": "major programme components covered under the ICDP-Rice",
+      "chunk_id": 42,
+      "source": "Integrated Cereal Development Programme (ICDP)-Rice",
+      "target": "Sprayer P.P. Equipment",
+      "key": 0
+    },
+    {
+      "relation": "HAS_COMPONENT",
+      "evidence": "major programme components covered under the ICDP-Rice",
+      "chunk_id": 42,
+      "source": "Integrated Cereal Development Programme (ICDP)-Rice",
+      "target": "Hand Tool",
+      "key": 0
+    },
+    {
+      "relation": "HAS_COMPONENT",
+      "evidence": "major programme components covered under the ICDP-Rice",
+      "chunk_id": 42,
+      "source": "Integrated Cereal Development Programme (ICDP)-Rice",
+      "target": "Farm Implements",
+      "key": 0
+    },
+    {
+      "relation": "HAS_COMPONENT",
+      "evidence": "major programme components covered under the ICDP-Rice",
+      "chunk_id": 42,
+      "source": "Integrated Cereal Development Programme (ICDP)-Rice",
+      "target": "Power Tiller",
+      "key": 0
+    },
+    {
+      "relation": "OFFERS_SUBSIDY",
+      "evidence": "Subsidy is available under the Scheme on various components including agriculture implements such as Plant Protection Equipments.",
+      "chunk_id": 42,
+      "source": "Integrated Cereal Development Programme (ICDP)-Rice",
+      "target": "Subsidy on various components",
+      "key": 0
+    },
+    {
+      "relation": "REQUIRES_ELIGIBILITY",
+      "evidence": "Eligibility criteria - All Categories of Farmers",
+      "chunk_id": 42,
+      "source": "Integrated Cereal Development Programme (ICDP)-Rice",
+      "target": "All Categories of Farmers",
+      "key": 0
+    },
+    {
+      "relation": "OFFERS_SUBSIDY",
+      "evidence": "Subsidy is also available on certified quality seeds and IPM demonstrations.",
+      "chunk_id": 42,
+      "source": "Integrated Cereal Development Programme (ICDP)-Rice",
+      "target": "Subsidy on certified quality seeds",
+      "key": 0
+    },
+    {
+      "relation": "OFFERS_SUBSIDY",
+      "evidence": "Subsidy is also available on certified quality seeds and IPM demonstrations.",
+      "chunk_id": 42,
+      "source": "Integrated Cereal Development Programme (ICDP)-Rice",
+      "target": "Subsidy on IPM demonstrations",
+      "key": 0
+    },
+    {
+      "relation": "REQUIRES_ELIGIBILITY",
+      "evidence": "Beneficiaries - Individual, Family, Community, Women, other",
+      "chunk_id": 42,
+      "source": "Integrated Cereal Development Programme (ICDP)-Rice",
+      "target": "Individual",
+      "key": 0
+    },
+    {
+      "relation": "REQUIRES_ELIGIBILITY",
+      "evidence": "Beneficiaries - Individual, Family, Community, Women, other",
+      "chunk_id": 42,
+      "source": "Integrated Cereal Development Programme (ICDP)-Rice",
+      "target": "Family",
+      "key": 0
+    },
+    {
+      "relation": "REQUIRES_ELIGIBILITY",
+      "evidence": "Beneficiaries - Individual, Family, Community, Women, other",
+      "chunk_id": 42,
+      "source": "Integrated Cereal Development Programme (ICDP)-Rice",
+      "target": "Community",
+      "key": 0
+    },
+    {
+      "relation": "REQUIRES_ELIGIBILITY",
+      "evidence": "Beneficiaries - Individual, Family, Community, Women, other",
+      "chunk_id": 42,
+      "source": "Integrated Cereal Development Programme (ICDP)-Rice",
+      "target": "Women",
+      "key": 0
+    },
+    {
+      "relation": "REQUIRES_ELIGIBILITY",
+      "evidence": "Beneficiaries - Individual, Family, Community, Women, other",
+      "chunk_id": 42,
+      "source": "Integrated Cereal Development Programme (ICDP)-Rice",
+      "target": "other",
+      "key": 0
+    },
+    {
+      "relation": "REQUIRES_ELIGIBILITY",
+      "evidence": "All states are eligible to avail this scheme.",
+      "chunk_id": 44,
+      "source": "Minimum Support Price Scheme",
+      "target": "Farmers",
+      "key": 0
+    },
+    {
+      "relation": "CONTACT_OFFICER",
+      "evidence": "The benefits of the scheme reach the farmers through State Departments of Agriculture.",
+      "chunk_id": 44,
+      "source": "Minimum Support Price Scheme",
+      "target": "State Departments of Agriculture",
+      "key": 0
+    },
+    {
+      "relation": "OFFERS_SUBSIDY",
+      "evidence": "Minimum support price (2010-11) for Paddy is 1000 for Common and 1030 for Grade 'A'",
+      "chunk_id": 45,
+      "source": "Minimum support price",
+      "target": "Paddy",
+      "key": 0
+    },
+    {
+      "relation": "CONTACT_OFFICER",
+      "evidence": "NAFED appoints state level agencies in consultation with the State Governments",
+      "chunk_id": 45,
+      "source": "National Agricultural Co-operative Marketing Federation (NAFED)",
+      "target": "National Agricultural Insurance Scheme (NAIS)",
+      "key": 0
+    }
+  ]
+}

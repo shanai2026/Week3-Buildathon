@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+venv/
+data/faiss_index/
+data/knowledge_graph.json
+data/tn_agri_schemes.md
